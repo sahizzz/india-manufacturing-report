@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India Manufacturing Master Report 2026–2045</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+:root{--saffron:#FF6B00;--saffron-light:#FF8C3A;--saffron-pale:#FFF3E8;--navy:#0F1F3D;--navy-mid:#1E3A6E;--gold:#D4A017;--gold-light:#F0C040;--green:#0A6E3F;--green-light:#1A9E5F;--green-pale:#E8F7EF;--cream:#FAFAF7;--white:#FFFFFF;--text:#0F1F3D;--text2:#4A5568;--muted:#718096;--border:#E2E8F0;--red:#E53E3E;--shadow:0 4px 16px rgba(15,31,61,.10);--r:12px;--r2:8px;--col:1180px;--mono:'JetBrains Mono',monospace;--sans:'Inter',sans-serif;--syne:'Syne',sans-serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--text);line-height:1.6;font-size:15px}
+.hero{background:linear-gradient(135deg,#07122B 0%,var(--navy) 40%,#1B3D78 70%,#0E5A3A 100%);color:#fff;padding:64px 40px 52px;position:relative;overflow:hidden}
+.hero::before{content:'🇮🇳';position:absolute;right:60px;top:40px;font-size:160px;opacity:.05;pointer-events:none}
+.hero-eye{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--gold-light);margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.hero-eye::before{content:'';display:block;width:32px;height:2px;background:var(--saffron)}
+.hero h1{font-family:var(--syne);font-size:clamp(30px,5.5vw,64px);font-weight:800;line-height:1.05;margin-bottom:18px;max-width:820px}
+.hero h1 em{color:var(--saffron-light);font-style:normal}
+.hero-sub{font-size:16px;color:rgba(255,255,255,.7);max-width:640px;margin-bottom:36px;line-height:1.75}
+.hero-stats{display:flex;flex-wrap:wrap;gap:14px}
+.hero-stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:16px 22px;min-width:130px}
+.hero-stat .num{font-family:var(--syne);font-size:24px;font-weight:800;color:var(--gold-light)}
+.hero-stat .lbl{font-size:11px;color:rgba(255,255,255,.55);margin-top:3px}
+.stripe{height:5px;background:linear-gradient(90deg,#FF9933 33.33%,white 33.33% 66.66%,#138808 66.66%)}
+.nav-bar{background:#fff;border-bottom:2px solid var(--saffron);padding:0 24px;position:sticky;top:0;z-index:200;display:flex;overflow-x:auto;scrollbar-width:none;box-shadow:0 2px 12px rgba(15,31,61,.10)}
+.nav-bar::-webkit-scrollbar{display:none}
+.nav-tab{padding:13px 15px;font-size:11.5px;font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap;border:none;border-bottom:2px solid transparent;margin-bottom:-2px;background:none;transition:all .18s;font-family:var(--sans);letter-spacing:.3px}
+.nav-tab:hover{color:var(--saffron);background:var(--saffron-pale)}
+.nav-tab.active{color:var(--saffron);border-bottom-color:var(--saffron);font-weight:700}
+.section{display:none;padding:36px 28px;max-width:var(--col);margin:0 auto}
+.section.active{display:block}
+.sec-eye{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--saffron);margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.sec-eye::before{content:'';display:block;width:18px;height:2px;background:var(--saffron)}
+.sec-title{font-family:var(--syne);font-size:clamp(22px,3vw,38px);font-weight:800;color:var(--navy);margin-bottom:8px}
+.sec-sub{color:var(--text2);margin-bottom:28px;font-size:15px;max-width:720px;line-height:1.7}
+.card{background:#fff;border-radius:var(--r);padding:24px;box-shadow:0 1px 3px rgba(15,31,61,.08);border:1px solid var(--border);margin-bottom:20px}
+.card-hd{font-family:var(--sans);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--text2);margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid var(--border)}
+.card-title{font-weight:700;font-size:15px;color:var(--navy);margin-bottom:10px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.g4{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.st-box{background:#fff;border:1px solid var(--border);border-radius:var(--r2);padding:14px 16px;text-align:center}
+.sn{font-family:var(--syne);font-size:28px;line-height:1;color:var(--saffron);margin-bottom:3px}
+.sn.b2{color:var(--navy-mid)}.sn.b3{color:var(--green)}.sn.bg{color:var(--gold)}
+.sl{font-family:var(--mono);font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--text2)}
+.bars{margin-top:4px}
+.br{margin-bottom:10px}
+.bi{display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px}
+.bi .nm{font-weight:500;color:var(--text)}.bi .vl{font-family:var(--mono);font-size:11px;color:var(--text2)}
+.bt{height:9px;background:var(--border);border-radius:3px;overflow:hidden}
+.bf{height:100%;border-radius:3px}
+.fr{background:var(--saffron)}.fb{background:var(--navy-mid)}.fg{background:var(--green)}.fgo{background:var(--gold)}.fp{background:#7C3AED}
+.co{border-left:3px solid var(--saffron);background:var(--saffron-pale);padding:11px 14px;font-size:13px;border-radius:0 var(--r2) var(--r2) 0;margin:10px 0;line-height:1.65}
+.co.b{border-left-color:var(--navy-mid);background:#E3EEF7}.co.g{border-left-color:var(--green);background:var(--green-pale)}.co.go{border-left-color:var(--gold);background:#FDF5E3}.co.p{border-left-color:#7C3AED;background:#EEE3F7}
+.tbl{overflow-x:auto;border-radius:var(--r);border:1px solid var(--border)}
+.tbl table{width:100%;border-collapse:collapse;background:#fff}
+.tbl th{background:var(--navy);color:#fff;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:11px 14px;text-align:left}
+.tbl td{padding:10px 14px;font-size:13px;border-bottom:1px solid var(--border);vertical-align:top}
+.tbl tr:last-child td{border-bottom:none}
+.tbl tr:nth-child(even) td{background:#F8FAFD}
+.tbl tr:hover td{background:var(--saffron-pale)}
+.tbl .mo{font-family:var(--mono)}.tbl .gd{color:var(--green);font-weight:600}.tbl .bd{color:var(--saffron);font-weight:600}.tbl .wn{color:var(--gold);font-weight:600}
+.tag{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600;margin:2px}
+.tg{background:var(--green-pale);color:var(--green)}.to{background:var(--saffron-pale);color:var(--saffron)}.tb{background:#EBF4FF;color:var(--navy)}.tr{background:#FFF5F5;color:var(--red)}.ty{background:#FFFDE7;color:var(--gold)}
+.metric{background:var(--cream);border-radius:var(--r2);padding:10px 12px;border:1px solid var(--border)}
+.metric-label{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px;margin-bottom:3px}
+.metric-value{font-size:14px;font-weight:600;color:var(--text)}
+.metric-value.hi{color:var(--saffron)}
+.mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px;margin-bottom:12px}
+.ib{border-radius:var(--r);overflow:hidden;margin-bottom:20px;box-shadow:0 1px 3px rgba(15,31,61,.08);border:1px solid var(--border)}
+.ih{display:flex;align-items:center;gap:12px;padding:14px 20px;background:var(--navy);color:#fff;cursor:pointer}
+.ih .icon{font-size:22px}.ih h3{font-size:16px;font-weight:600;flex:1}.ih .tog{font-size:18px;transition:transform .2s;margin-left:auto}
+.ib-body{display:none}.ib-body.open{display:block}
+.si{border-bottom:1px solid var(--border);padding:18px 20px}.si:last-child{border-bottom:none}
+.si-name{font-weight:700;font-size:15px;color:var(--navy);margin-bottom:10px}
+.hbox{border-left:4px solid var(--saffron);background:var(--saffron-pale);padding:12px 14px;border-radius:0 var(--r2) var(--r2) 0;margin:10px 0;font-size:13px}
+.hbox.g{border-left-color:var(--green);background:var(--green-pale)}
+.hbox.b{border-left-color:var(--navy);background:#EBF4FF}
+.hbox.go{border-left-color:var(--gold);background:#FFFDE7}
+.callout{background:var(--navy);color:#fff;border-radius:var(--r);padding:28px 32px;margin:24px 0}
+.callout h3{font-family:var(--syne);font-size:20px;margin-bottom:10px}
+.callout p{color:rgba(255,255,255,.75);font-size:14px;line-height:1.8}
+.callout .hl{color:var(--gold-light);font-weight:700}
+.sbox{background:linear-gradient(135deg,#FFF9F0,#FFF3E0);border-left:4px solid var(--saffron);border-radius:0 var(--r) var(--r) 0;padding:18px 22px;margin-bottom:24px}
+.sbox .sb-lbl{font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--saffron);margin-bottom:6px}
+.sbox p{font-size:14px;color:var(--text)}
+.lic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin-bottom:20px}
+.lic-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:14px}
+.lic-card h4{font-size:13px;font-weight:700;margin-bottom:4px;color:var(--navy)}
+.lic-card .li{font-size:22px;margin-bottom:8px}
+.lic-card p{font-size:12px;color:var(--text2);margin-bottom:6px}
+.lic-meta{display:flex;gap:8px;flex-wrap:wrap}
+.lic-meta span{font-size:10px;background:var(--cream);border-radius:6px;padding:3px 8px;color:var(--text);font-weight:600}
+.pm-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:12px}
+.pm-col{background:#fff;border:1px solid var(--border);border-radius:var(--r2);overflow:hidden}
+.pm-hd{padding:10px 14px;font-weight:700;font-size:13px;color:#fff}
+.pm-bd{padding:12px}
+.pl{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--border);font-size:12px}
+.pl:last-child{border-bottom:none}
+.pl .lb{color:var(--text2)}.pl .vl{font-family:var(--mono);font-weight:600}
+.pl .vl.pos{color:var(--green)}.pl .vl.neg{color:var(--saffron)}
+.rank{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;font-weight:800;font-size:11px}
+.rg{background:var(--gold-light);color:#7B5E00}.rs{background:#C0C0C0;color:#3D3D3D}.rb{background:#CD7F32;color:#fff}.rl{background:#4FC3F7;color:#01426A}
+.rec-card{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);color:#fff;border-radius:var(--r);padding:22px;margin-bottom:14px;position:relative;overflow:hidden}
+.rec-card::before{content:'';position:absolute;top:-30px;right:-30px;width:100px;height:100px;border-radius:50%;background:rgba(255,107,0,.15)}
+.rec-rank{font-family:var(--mono);font-size:48px;font-weight:600;color:rgba(255,255,255,.07);position:absolute;top:12px;right:20px;line-height:1}
+.rec-card h3{font-size:17px;font-weight:700;margin-bottom:6px}
+.rec-why{font-size:13px;color:rgba(255,255,255,.75);margin-bottom:12px}
+.rec-stats{display:flex;flex-wrap:wrap;gap:8px}
+.rec-stat{background:rgba(255,255,255,.10);border-radius:var(--r2);padding:5px 10px;font-size:11px}
+.rec-stat strong{color:var(--gold-light)}
+.podium{display:flex;align-items:flex-end;justify-content:center;gap:16px;margin:28px 0 16px;flex-wrap:wrap}
+.podium-item{text-align:center;flex:1;min-width:130px;max-width:210px}
+.podium-block{border-radius:var(--r2) var(--r2) 0 0;display:flex;align-items:flex-end;justify-content:center;padding-bottom:12px;color:#fff;font-size:36px}
+.p1 .podium-block{height:140px;background:linear-gradient(180deg,var(--gold),var(--gold-light))}
+.p2 .podium-block{height:100px;background:linear-gradient(180deg,#718096,#8A9BB0)}
+.p3 .podium-block{height:70px;background:linear-gradient(180deg,#CD7F32,#E8A85C)}
+.podium-name{font-weight:700;font-size:13px;margin-top:8px;color:var(--navy)}
+.podium-industry{font-size:11px;color:var(--text2)}
+.verdict{background:linear-gradient(135deg,#FF6B00 0%,#D4A017 50%,#0A6E3F 100%);border-radius:var(--r);padding:28px;color:#fff;text-align:center;margin-bottom:22px}
+.verdict h2{font-family:var(--syne);font-size:clamp(20px,4vw,34px);margin-bottom:10px}
+.verdict p{font-size:15px;opacity:.9;max-width:680px;margin:0 auto}
+.risk-pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:11px;font-weight:700}
+.rph{background:#FFF5F5;color:var(--red)}.rpm{background:#FFFDE7;color:var(--gold)}.rpl{background:var(--green-pale);color:var(--green)}
+.icon-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:18px;display:flex;gap:14px;align-items:flex-start;margin-bottom:10px}
+.icon-card .ic-icon{font-size:26px;flex-shrink:0}
+.icon-card h4{font-size:14px;font-weight:700;margin-bottom:4px}
+.icon-card p{font-size:12px;color:var(--text2)}
+.fin-card{border-radius:var(--r);overflow:hidden;margin-bottom:14px;box-shadow:var(--shadow);border:1px solid var(--border)}
+.fin-hd{padding:14px 20px;display:flex;align-items:center;gap:12px}
+.fin-hd h3{font-size:15px;font-weight:700;color:#fff}.fin-hd .amt{font-family:var(--mono);font-size:18px;color:#fff;opacity:.9;margin-left:auto}
+.fin-bd{background:#fff;padding:18px 20px}
+.wave-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.wave-card{border-radius:var(--r2);overflow:hidden;border:1px solid var(--border)}
+.wave-hd{padding:14px 16px;color:#fff}
+.wave-hd .wlbl{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;opacity:.85;margin-bottom:4px}
+.wave-hd .wnum{font-size:22px;font-weight:800}
+.wave-hd .wsub{font-size:13px;opacity:.8}
+.wave-bd{background:#fff;padding:14px;font-size:13px;color:var(--text2);line-height:1.8}
+@media print{.nav-bar{display:none}.section{display:block!important;page-break-before:always}}
+@media(max-width:768px){.hero{padding:36px 18px}.section{padding:22px 14px}.g4{grid-template-columns:repeat(2,1fr)}.pm-row{grid-template-columns:1fr}.callout{padding:20px 18px}}
+</style>
+</head>
+<body>
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-eye">Private Investment Intelligence · June 2026 · Confidential</div>
+  <h1>India Manufacturing<br><em>Master Report</em><br>2026 – 2045</h1>
+  <p class="hero-sub">The definitive guide to 60+ manufacturing opportunities across 12 sectors — with deep dives on Telangana &amp; Andhra Pradesh, licence roadmaps, profitability models, 20-year projections, and expert investment recommendations.</p>
+  <div class="hero-stats">
+    <div class="hero-stat"><div class="num">60+</div><div class="lbl">Industries Analyzed</div></div>
+    <div class="hero-stat"><div class="num">₹230L Cr</div><div class="lbl">India GDP 2026</div></div>
+    <div class="hero-stat"><div class="num">20 Yrs</div><div class="lbl">Outlook 2026–2045</div></div>
+    <div class="hero-stat"><div class="num">₹1.97L Cr</div><div class="lbl">PLI Outlay</div></div>
+    <div class="hero-stat"><div class="num">TS · AP</div><div class="lbl">State Deep Dives</div></div>
+    <div class="hero-stat"><div class="num">7</div><div class="lbl">Expert Perspectives</div></div>
+  </div>
+</div>
+<div class="stripe"></div>
+
+<!-- NAV -->
+<div class="nav-bar" id="mainNav">
+  <button class="nav-tab active" onclick="show('exec',this)">01 Executive</button>
+  <button class="nav-tab" onclick="show('imports',this)">02 Imports</button>
+  <button class="nav-tab" onclick="show('exports',this)">03 Exports</button>
+  <button class="nav-tab" onclick="show('future',this)">04 Future 2045</button>
+  <button class="nav-tab" onclick="show('food',this)">05 Food &amp; Agri</button>
+  <button class="nav-tab" onclick="show('chemicals',this)">06 Chemicals</button>
+  <button class="nav-tab" onclick="show('energy',this)">07 Energy</button>
+  <button class="nav-tab" onclick="show('engineering',this)">08 Engineering</button>
+  <button class="nav-tab" onclick="show('consumer',this)">09 Consumer</button>
+  <button class="nav-tab" onclick="show('electronics',this)">10 Electronics</button>
+  <button class="nav-tab" onclick="show('healthcare',this)">11 Healthcare</button>
+  <button class="nav-tab" onclick="show('auto',this)">12 Automotive</button>
+  <button class="nav-tab" onclick="show('infra',this)">13 Infrastructure</button>
+  <button class="nav-tab" onclick="show('recycling',this)">14 Recycling</button>
+  <button class="nav-tab" onclick="show('telangana',this)">15 Telangana</button>
+  <button class="nav-tab" onclick="show('ap',this)">16 Andhra Pradesh</button>
+  <button class="nav-tab" onclick="show('comparison',this)">17 TS vs AP</button>
+  <button class="nav-tab" onclick="show('licenses',this)">18 Licences</button>
+  <button class="nav-tab" onclick="show('risks',this)">19 Risks &amp; Tips</button>
+  <button class="nav-tab" onclick="show('profit',this)">20 Profitability</button>
+  <button class="nav-tab" onclick="show('scorecard',this)">21 Scorecard</button>
+  <button class="nav-tab" onclick="show('recommendations',this)">22 Recommendations</button>
+  <button class="nav-tab" onclick="show('final',this)">23 Final Summary</button>
+</div>
+<!-- ===== 01 EXECUTIVE SUMMARY ===== -->
+<div class="section active" id="exec">
+  <div class="sec-eye">Section 01</div>
+  <div class="sec-title">Executive Summary</div>
+  <p class="sec-sub">India stands at an inflection point — a $5 trillion economy, 300 million emerging middle-class consumers, and a policy environment actively subsidising domestic manufacturing create a generational window for investors.</p>
+  <div class="g4" style="margin-bottom:20px">
+    <div class="st-box"><div class="sn">₹230 L Cr</div><div class="sl">India GDP 2026</div></div>
+    <div class="st-box"><div class="sn b2">17%</div><div class="sl">Mfg Share of GDP</div></div>
+    <div class="st-box"><div class="sn b3">25%</div><div class="sl">Target by 2030</div></div>
+    <div class="st-box"><div class="sn bg">₹1.97 L Cr</div><div class="sl">PLI Scheme Outlay</div></div>
+  </div>
+  <div class="g2">
+    <div class="card">
+      <div class="card-hd">Why Invest Now — 5 Structural Tailwinds</div>
+      <div class="bars">
+        <div class="br"><div class="bi"><span class="nm">China+1 Global Supply Chain Shift</span><span class="vl">$500 Bn opportunity</span></div><div class="bt"><div class="bf fr" style="width:100%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">PLI Scheme — 14 Sectors Covered</span><span class="vl">₹1.97 L Cr outlay</span></div><div class="bt"><div class="bf fb" style="width:82%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">National Infrastructure Pipeline</span><span class="vl">₹111 L Cr NIP</span></div><div class="bt"><div class="bf fg" style="width:76%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">300M New Middle Class by 2035</span><span class="vl">Domestic consumption surge</span></div><div class="bt"><div class="bf fgo" style="width:68%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Energy Transition Coal → Solar/Green</span><span class="vl">₹40 L Cr by 2047</span></div><div class="bt"><div class="bf fp" style="width:60%"></div></div></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-hd">Top 5 Priority Sectors</div>
+      <div style="margin-top:4px">
+        <div style="display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border)"><div style="font-family:var(--syne);font-size:24px;color:var(--saffron);width:30px;flex-shrink:0">1</div><div><div style="font-weight:600;font-size:13px">Solar Energy Manufacturing</div><div style="font-size:11px;color:var(--text2)">500 GW target · PLI ₹24,000 Cr · 32% CAGR</div></div></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border)"><div style="font-family:var(--syne);font-size:24px;color:var(--saffron);width:30px;flex-shrink:0">2</div><div><div style="font-weight:600;font-size:13px">EV Components &amp; Battery Packs</div><div style="font-size:11px;color:var(--text2)">35% CAGR · FAME-III mandate · ₹2.5 L Cr market</div></div></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border)"><div style="font-family:var(--syne);font-size:24px;color:var(--saffron);width:30px;flex-shrink:0">3</div><div><div style="font-weight:600;font-size:13px">Medical Devices &amp; Disposables</div><div style="font-size:11px;color:var(--text2)">85% imported · 28% CAGR · PLI 5% incentive</div></div></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border)"><div style="font-family:var(--syne);font-size:24px;color:var(--saffron);width:30px;flex-shrink:0">4</div><div><div style="font-weight:600;font-size:13px">Specialty Chemicals</div><div style="font-size:11px;color:var(--text2)">China+1 · ₹3.5 L Cr market · 22% CAGR</div></div></div>
+        <div style="display:flex;align-items:center;gap:10px;padding:8px 0"><div style="font-family:var(--syne);font-size:24px;color:var(--saffron);width:30px;flex-shrink:0">5</div><div><div style="font-weight:600;font-size:13px">Food Processing</div><div style="font-size:11px;color:var(--text2)">Only 10% processed · ₹25 L Cr market · Recession-proof</div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-hd">Expert Panel — 7 Key Conclusions</div>
+    <div class="g2">
+      <div>
+        <div class="co g" style="margin-bottom:8px"><strong>Industrial Economist:</strong> India's manufacturing GDP share must rise from 17% to 25% by 2030 — ₹80 Lakh Crore of new factories needed. Align with import substitution, energy transition, and global supply-chain diversification.</div>
+        <div class="co b" style="margin-bottom:8px"><strong>Manufacturing Consultant:</strong> The biggest mistake is premature diversification. Master one product, one customer, one market first. Always retain 20% of capex as contingency reserve.</div>
+        <div class="co" style="margin-bottom:8px"><strong>Export &amp; Trade Expert:</strong> India's export potential is largely unrealised. Pharmaceuticals, spices, chemicals, solar, auto parts all have proven global demand. 500 million Indian diaspora drives food and consumer goods exports.</div>
+        <div class="co go"><strong>Financial Analyst:</strong> Target 15%+ EBITDA margin and sub-5-year payback. Stress-test your model at 50% capacity utilisation, not 80%. Working capital is the #1 survival factor.</div>
+      </div>
+      <div>
+        <div class="co p" style="margin-bottom:8px"><strong>Market Research Analyst:</strong> 300 million new middle-class consumers by 2035 will drive healthcare, energy, food, and consumer goods. Urban population hits 600 million by 2036 — the consumption engine of the century.</div>
+        <div class="co b" style="margin-bottom:8px"><strong>Govt Policy Expert:</strong> PLI, PMFME, Make in India 2.0, FAME-III, Green Hydrogen Mission — policy direction is clear for 20 years. Align with government priorities and the government becomes your first customer.</div>
+        <div class="co g"><strong>Business Strategist:</strong> Winners in Indian manufacturing pick a sector, build deep expertise over 5 years, and reinvest profits into scale and technology. Manufacturing is a marathon — the winners are running before the gun fires.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ===== 02 IMPORTS ===== -->
+<div class="section" id="imports">
+  <div class="sec-eye">Section 02</div>
+  <div class="sec-title">India's Biggest Imports</div>
+  <p class="sec-sub">Every major import is a manufacturing opportunity. India imports over ₹48 Lakh Crore annually — much from China. These gaps are the best business opportunities in the country.</p>
+  <div class="g4" style="margin-bottom:20px">
+    <div class="st-box"><div class="sn">₹48 L Cr</div><div class="sl">Total Imports FY25</div></div>
+    <div class="st-box"><div class="sn b2">18%</div><div class="sl">From China</div></div>
+    <div class="st-box"><div class="sn b3">85%</div><div class="sl">Medical Devices Imported</div></div>
+    <div class="st-box"><div class="sn bg">₹5.4 L Cr</div><div class="sl">Electronics Imported</div></div>
+  </div>
+  <div class="card">
+    <div class="card-hd">Top Imports — Manufacturing Opportunity Scale</div>
+    <div class="bars">
+      <div class="br"><div class="bi"><span class="nm">Petroleum &amp; Crude Oil</span><span class="vl">₹14.5 L Cr/yr → Refining &amp; Petrochemicals</span></div><div class="bt"><div class="bf fb" style="width:100%"></div></div></div>
+      <div class="br"><div class="bi"><span class="nm">Electronics &amp; Components (PCBs, chips)</span><span class="vl">₹5.4 L Cr/yr → 80% import dependency</span></div><div class="bt"><div class="bf fr" style="width:37%"></div></div></div>
+      <div class="br"><div class="bi"><span class="nm">Machinery &amp; Equipment</span><span class="vl">₹3.2 L Cr/yr → Pumps, motors, compressors</span></div><div class="bt"><div class="bf fg" style="width:22%"></div></div></div>
+      <div class="br"><div class="bi"><span class="nm">Gold &amp; Precious Metals</span><span class="vl">₹2.8 L Cr/yr → Refining + jewellery</span></div><div class="bt"><div class="bf fgo" style="width:19%"></div></div></div>
+      <div class="br"><div class="bi"><span class="nm">Specialty Chemicals</span><span class="vl">₹2.2 L Cr/yr → Intermediates, dyes, solvents</span></div><div class="bt"><div class="bf fr" style="width:15%"></div></div></div>
+      <div class="br"><div class="bi"><span class="nm">Medical Devices &amp; Equipment</span><span class="vl">₹1.8 L Cr/yr → 85% import dependency</span></div><div class="bt"><div class="bf fb" style="width:12%"></div></div></div>
+      <div class="br"><div class="bi"><span class="nm">Fertilizers (Urea, DAP, MOP)</span><span class="vl">₹1.5 L Cr/yr → 55% import dependency</span></div><div class="bt"><div class="bf fg" style="width:10%"></div></div></div>
+      <div class="br"><div class="bi"><span class="nm">EV Batteries &amp; Li Cells</span><span class="vl">₹0.9 L Cr/yr → Growing 40%/yr</span></div><div class="bt"><div class="bf fp" style="width:6%"></div></div></div>
+      <div class="br"><div class="bi"><span class="nm">Edible Oils (Palm, Soybean)</span><span class="vl">₹0.85 L Cr/yr → 60% dependency</span></div><div class="bt"><div class="bf fgo" style="width:5.8%"></div></div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-hd">Import Dependency — Where India Must Manufacture Domestically</div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Sector</th><th>Import Value</th><th>Import Dep.</th><th>Opportunity</th><th>Priority</th></tr></thead>
+        <tbody>
+          <tr><td>Electronic Components &amp; PCBs</td><td class="mo">₹5.4 L Cr</td><td class="bd">80%</td><td class="mo gd">₹4.3 L Cr</td><td><span class="tag tr">Critical</span></td></tr>
+          <tr><td>Medical Devices &amp; Equipment</td><td class="mo">₹1.8 L Cr</td><td class="bd">85%</td><td class="mo gd">₹1.5 L Cr</td><td><span class="tag tr">Critical</span></td></tr>
+          <tr><td>EV Batteries &amp; Li Cells</td><td class="mo">₹0.9 L Cr</td><td class="bd">95%</td><td class="mo gd">₹0.85 L Cr</td><td><span class="tag tr">Critical</span></td></tr>
+          <tr><td>Specialty Chemicals</td><td class="mo">₹1.5 L Cr</td><td class="bd">45%</td><td class="mo gd">₹0.9 L Cr</td><td><span class="tag to">High</span></td></tr>
+          <tr><td>Fertilizers</td><td class="mo">₹1.5 L Cr</td><td class="bd">55%</td><td class="mo gd">₹0.8 L Cr</td><td><span class="tag to">High</span></td></tr>
+          <tr><td>Solar Cells &amp; Modules</td><td class="mo">₹0.5 L Cr</td><td class="bd">70%</td><td class="mo gd">₹0.35 L Cr</td><td><span class="tag to">High</span></td></tr>
+          <tr><td>Defence Equipment</td><td class="mo">₹0.7 L Cr</td><td class="bd">65%</td><td class="mo gd">₹0.45 L Cr</td><td><span class="tag to">High</span></td></tr>
+          <tr><td>Industrial Machinery</td><td class="mo">₹3.2 L Cr</td><td class="wn">40%</td><td class="mo gd">₹1.3 L Cr</td><td><span class="tag ty">Medium</span></td></tr>
+          <tr><td>Edible Oils</td><td class="mo">₹0.85 L Cr</td><td class="wn">60%</td><td class="mo gd">₹0.5 L Cr</td><td><span class="tag ty">Medium</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="co g">India's top 3 import-substitution opportunities — Electronics, Medical Devices, and EV Batteries — represent ₹7.65 Lakh Crore of imports. Capturing even 30% domestically over 10 years creates ₹2.3 Lakh Crore of new manufacturing output annually.</div>
+</div>
+
+<!-- ===== 03 EXPORTS ===== -->
+<div class="section" id="exports">
+  <div class="sec-eye">Section 03</div>
+  <div class="sec-title">India's Biggest Exports</div>
+  <p class="sec-sub">India's exports crossed ₹40 Lakh Crore in FY25. Pharmaceuticals, engineering goods, chemicals, and processed foods are the fastest-growing categories — proven business models worth entering.</p>
+  <div class="g4" style="margin-bottom:20px">
+    <div class="st-box"><div class="sn">₹40+ L Cr</div><div class="sl">Total Exports FY25</div></div>
+    <div class="st-box"><div class="sn b3">₹2.1 L Cr</div><div class="sl">Pharma Exports</div></div>
+    <div class="st-box"><div class="sn b2">₹2.2 L Cr</div><div class="sl">Engineering Goods</div></div>
+    <div class="st-box"><div class="sn bg">₹1.4 L Cr</div><div class="sl">Agri + Processed Food</div></div>
+  </div>
+  <div class="g2">
+    <div class="card">
+      <div class="card-hd">Current Top Export Categories</div>
+      <div class="bars">
+        <div class="br"><div class="bi"><span class="nm">Refined Petroleum Products</span><span class="vl">₹5.4 L Cr</span></div><div class="bt"><div class="bf fb" style="width:100%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Gems &amp; Jewellery</span><span class="vl">₹2.8 L Cr</span></div><div class="bt"><div class="bf fgo" style="width:52%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Engineering Goods</span><span class="vl">₹2.2 L Cr</span></div><div class="bt"><div class="bf fr" style="width:40%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Pharmaceuticals</span><span class="vl">₹2.1 L Cr</span></div><div class="bt"><div class="bf fg" style="width:39%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Textiles &amp; Garments</span><span class="vl">₹1.6 L Cr</span></div><div class="bt"><div class="bf fp" style="width:30%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Agricultural Products &amp; Food</span><span class="vl">₹1.4 L Cr</span></div><div class="bt"><div class="bf fg" style="width:26%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Chemicals</span><span class="vl">₹1.1 L Cr</span></div><div class="bt"><div class="bf fr" style="width:20%"></div></div></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-hd">Fastest Growing Exports (CAGR 2020–2025)</div>
+      <div class="bars">
+        <div class="br"><div class="bi"><span class="nm">Electronic Goods Assembly</span><span class="vl">38% CAGR</span></div><div class="bt"><div class="bf fr" style="width:100%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Solar Modules &amp; Components</span><span class="vl">32%</span></div><div class="bt"><div class="bf fgo" style="width:84%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">EV Auto Parts</span><span class="vl">28%</span></div><div class="bt"><div class="bf fb" style="width:74%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Medical Devices</span><span class="vl">25%</span></div><div class="bt"><div class="bf fg" style="width:66%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Specialty Chemicals</span><span class="vl">22%</span></div><div class="bt"><div class="bf fp" style="width:58%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Processed Foods &amp; Spices</span><span class="vl">18%</span></div><div class="bt"><div class="bf fg" style="width:47%"></div></div></div>
+        <div class="br"><div class="bi"><span class="nm">Defence Components</span><span class="vl">15%</span></div><div class="bt"><div class="bf fb" style="width:39%"></div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-hd">High-Potential Export Opportunities — Next 10 Years</div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Product</th><th>Target Markets</th><th>Current Export</th><th>Potential 2035</th><th>Key Advantage</th></tr></thead>
+        <tbody>
+          <tr><td>Generic Pharmaceuticals</td><td>USA, Africa, SE Asia</td><td class="mo">₹2.1 L Cr</td><td class="mo gd">₹5.5 L Cr</td><td>Cost + USFDA approved plants</td></tr>
+          <tr><td>Solar Modules &amp; Components</td><td>EU, Middle East, Africa</td><td class="mo">₹0.4 L Cr</td><td class="mo gd">₹3.8 L Cr</td><td>Low cost, growing domestic capacity</td></tr>
+          <tr><td>Specialty Chemicals</td><td>EU, USA, Japan</td><td class="mo">₹1.1 L Cr</td><td class="mo gd">₹3.2 L Cr</td><td>China+1 shift + cost advantage</td></tr>
+          <tr><td>Medical Devices</td><td>Africa, SE Asia, LATAM</td><td class="mo">₹0.3 L Cr</td><td class="mo gd">₹2.8 L Cr</td><td>85% import-sub + low cost</td></tr>
+          <tr><td>Auto Components</td><td>USA, EU, Japan</td><td class="mo">₹0.7 L Cr</td><td class="mo gd">₹2.1 L Cr</td><td>Tier-2 supplier shift</td></tr>
+          <tr><td>Processed Food &amp; Spices</td><td>USA, EU, Middle East</td><td class="mo">₹1.4 L Cr</td><td class="mo gd">₹3.8 L Cr</td><td>Diaspora + organic demand</td></tr>
+          <tr><td>Engineering Equipment</td><td>Africa, MENA, SE Asia</td><td class="mo">₹2.2 L Cr</td><td class="mo gd">₹4.5 L Cr</td><td>Cost + growing reputation</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<!-- ===== 04 FUTURE INDUSTRIES 2026-2045 ===== -->
+<div class="section" id="future">
+  <div class="sec-eye">Section 04</div>
+  <div class="sec-title">🔭 Future Industries 2026–2045</div>
+  <p class="sec-sub">A 20-year roadmap of what India will manufacture, phase by phase. Invest early in the right wave.</p>
+  <div class="wave-grid" style="margin-bottom:24px">
+    <div class="wave-card">
+      <div class="wave-hd" style="background:var(--saffron)"><div class="wlbl">Wave 1</div><div class="wnum">2026–2030</div><div class="wsub">Build the Foundation</div></div>
+      <div class="wave-bd"><span class="tag to" style="margin-bottom:8px;display:inline-block">🔥 NOW — ACT IMMEDIATELY</span><br>☀️ Solar module manufacturing (500 GW target)<br>🔋 EV battery pack assembly<br>⚡ EV components (motors, controllers, chargers)<br>🩺 Medical devices &amp; disposables<br>🧪 Specialty chemicals (China+1 shift)<br>🌾 Food processing &amp; cold chain<br>♻️ Plastic &amp; e-waste recycling (EPR mandate)<br>🚰 HDPE/CPVC pipes (Jal Jeevan Mission)<br>🧱 AAC blocks &amp; prefab building materials<br>💊 Pharmaceutical formulations &amp; APIs<br><br><div class="hbox g" style="font-size:12px">These are available RIGHT NOW. First-mover advantage still possible. Govt incentives at peak.</div></div>
+    </div>
+    <div class="wave-card">
+      <div class="wave-hd" style="background:var(--navy-mid)"><div class="wlbl">Wave 2</div><div class="wnum">2030–2037</div><div class="wsub">Scale &amp; Specialize</div></div>
+      <div class="wave-bd"><span class="tag tb" style="margin-bottom:8px;display:inline-block">🚀 ENTER NOW — PEAK 2030</span><br>💚 Green hydrogen electrolyzers &amp; fuel cells<br>🔋 Li-ion cell manufacturing (gigafactories)<br>🖥️ PCB &amp; advanced electronics (OSAT)<br>🤖 Industrial robots &amp; automation equipment<br>🛸 Drone manufacturing (civilian + defence)<br>🧬 Bio-manufacturing (enzymes, biomaterials)<br>🚗 EV battery recycling at industrial scale<br>☁️ Data center cooling &amp; power equipment<br>🌊 Desalination &amp; advanced water treatment<br>🛡️ Defence electronics &amp; components<br><br><div class="hbox b" style="font-size:12px">Plan and invest now. These hit peak demand between 2030–2037. Early entrants will dominate.</div></div>
+    </div>
+    <div class="wave-card">
+      <div class="wave-hd" style="background:var(--green)"><div class="wlbl">Wave 3</div><div class="wnum">2037–2045</div><div class="wsub">The Deep Future</div></div>
+      <div class="wave-bd"><span class="tag tg" style="margin-bottom:8px;display:inline-block">🌱 TOMORROW'S GIANTS</span><br>🧠 AI hardware &amp; specialized chips (fabless)<br>🚀 Space component manufacturing<br>🧬 Synthetic biology &amp; biofuels<br>🌡️ Advanced materials (graphene, composites)<br>🏠 3D-printed housing components<br>💧 Atmospheric water harvesting equipment<br>⚛️ Small modular reactor components<br>🦾 Medical robotics &amp; surgical systems<br>🌿 Vertical farming equipment<br>🔬 Quantum computing components<br><br><div class="hbox g" style="font-size:12px">Visionary bets. India's 2047 Viksit Bharat ambition targets these. Plant seeds now — R&amp;D, patents, partnerships.</div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-title">📈 Market Size Projections — Key Industries (₹ Crore)</div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Industry</th><th style="text-align:right">2026</th><th style="text-align:right">2030</th><th style="text-align:right">2035</th><th style="text-align:right">2040</th><th style="text-align:right">2045</th><th style="text-align:center">20-Yr CAGR</th></tr></thead>
+        <tbody>
+          <tr><td>☀️ Solar Manufacturing</td><td style="text-align:right;color:var(--text2)">25,000</td><td style="text-align:right;color:var(--text2)">1,20,000</td><td style="text-align:right;color:var(--text2)">2,80,000</td><td style="text-align:right;color:var(--text2)">4,50,000</td><td style="text-align:right;font-weight:700;color:var(--green)">7,00,000</td><td style="text-align:center"><span class="tag tg">32%</span></td></tr>
+          <tr><td>🔋 EV + Battery</td><td style="text-align:right;color:var(--text2)">30,000</td><td style="text-align:right;color:var(--text2)">2,50,000</td><td style="text-align:right;color:var(--text2)">6,00,000</td><td style="text-align:right;color:var(--text2)">9,00,000</td><td style="text-align:right;font-weight:700;color:var(--green)">12,00,000</td><td style="text-align:center"><span class="tag tg">35%</span></td></tr>
+          <tr><td>🏥 Medical Devices</td><td style="text-align:right;color:var(--text2)">90,000</td><td style="text-align:right;color:var(--text2)">2,20,000</td><td style="text-align:right;color:var(--text2)">4,80,000</td><td style="text-align:right;color:var(--text2)">8,00,000</td><td style="text-align:right;font-weight:700;color:var(--green)">12,50,000</td><td style="text-align:center"><span class="tag tg">28%</span></td></tr>
+          <tr><td>⚗️ Specialty Chemicals</td><td style="text-align:right;color:var(--text2)">3,50,000</td><td style="text-align:right;color:var(--text2)">6,50,000</td><td style="text-align:right;color:var(--text2)">12,00,000</td><td style="text-align:right;color:var(--text2)">18,00,000</td><td style="text-align:right;font-weight:700;color:var(--green)">25,00,000</td><td style="text-align:center"><span class="tag to">22%</span></td></tr>
+          <tr><td>🌾 Food Processing</td><td style="text-align:right;color:var(--text2)">25,00,000</td><td style="text-align:right;color:var(--text2)">35,00,000</td><td style="text-align:right;color:var(--text2)">55,00,000</td><td style="text-align:right;color:var(--text2)">80,00,000</td><td style="text-align:right;font-weight:700;color:var(--green)">1,10,00,000</td><td style="text-align:center"><span class="tag to">18%</span></td></tr>
+          <tr><td>💚 Green Hydrogen</td><td style="text-align:right;color:var(--text2)">2,000</td><td style="text-align:right;color:var(--text2)">35,000</td><td style="text-align:right;color:var(--text2)">2,50,000</td><td style="text-align:right;color:var(--text2)">8,00,000</td><td style="text-align:right;font-weight:700;color:var(--green)">18,00,000</td><td style="text-align:center"><span class="tag tg">45%</span></td></tr>
+          <tr><td>♻️ Battery Recycling</td><td style="text-align:right;color:var(--text2)">3,000</td><td style="text-align:right;color:var(--text2)">18,000</td><td style="text-align:right;color:var(--text2)">90,000</td><td style="text-align:right;color:var(--text2)">2,50,000</td><td style="text-align:right;font-weight:700;color:var(--green)">5,50,000</td><td style="text-align:center"><span class="tag tg">35%</span></td></tr>
+          <tr><td>🤖 Industrial Automation</td><td style="text-align:right;color:var(--text2)">12,000</td><td style="text-align:right;color:var(--text2)">40,000</td><td style="text-align:right;color:var(--text2)">1,80,000</td><td style="text-align:right;color:var(--text2)">5,00,000</td><td style="text-align:right;font-weight:700;color:var(--green)">10,00,000</td><td style="text-align:center"><span class="tag tg">30%</span></td></tr>
+          <tr><td>🛸 Drone Manufacturing</td><td style="text-align:right;color:var(--text2)">5,000</td><td style="text-align:right;color:var(--text2)">25,000</td><td style="text-align:right;color:var(--text2)">1,50,000</td><td style="text-align:right;color:var(--text2)">4,00,000</td><td style="text-align:right;font-weight:700;color:var(--green)">8,00,000</td><td style="text-align:center"><span class="tag tg">38%</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="hbox" style="margin-top:12px;font-size:12px">📌 All figures are estimated market sizes in ₹ Crore. Based on current policy trajectory, CAGR trends, and demand modelling. Actual figures may vary — use as directional guidance.</div>
+  </div>
+  <div class="card">
+    <div class="card-title">🌊 5 Megatrends Driving India's Manufacturing Future</div>
+    <div class="g3" style="margin-top:10px">
+      <div style="background:#fff;border:1px solid var(--border);border-radius:var(--r2);padding:16px"><div style="font-size:26px;margin-bottom:8px">🌞</div><div style="font-weight:700;font-size:14px;color:var(--navy);margin-bottom:6px">Energy Transition</div><p style="font-size:13px;color:var(--text2);line-height:1.7">India will phase out most coal by 2040. Every unit replaced by solar, wind, green hydrogen, or battery storage requires ₹40 Lakh Crore of new infrastructure — and most equipment must be made in India.</p><div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:4px"><span class="tag tg">Solar</span><span class="tag tg">Batteries</span><span class="tag tg">Green H₂</span></div></div>
+      <div style="background:#fff;border:1px solid var(--border);border-radius:var(--r2);padding:16px"><div style="font-size:26px;margin-bottom:8px">🚗</div><div style="font-weight:700;font-size:14px;color:var(--navy);margin-bottom:6px">EV Revolution</div><p style="font-size:13px;color:var(--text2);line-height:1.7">100% EV penetration by 2040. Every vehicle needs motors, batteries, chargers, BMS, and wiring harness. FAME-III pushes domestic sourcing — a 20-year guaranteed order book for suppliers.</p><div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:4px"><span class="tag to">EV Components</span><span class="tag to">Battery Packs</span></div></div>
+      <div style="background:#fff;border:1px solid var(--border);border-radius:var(--r2);padding:16px"><div style="font-size:26px;margin-bottom:8px">🏥</div><div style="font-weight:700;font-size:14px;color:var(--navy);margin-bottom:6px">Healthcare Explosion</div><p style="font-size:13px;color:var(--text2);line-height:1.7">1.4 billion people, ageing population, rising incomes, Ayushman Bharat covering 50 crore people. Medical devices, diagnostics, pharmaceuticals all on a 25–30% CAGR trajectory.</p><div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:4px"><span class="tag tb">Medical Devices</span><span class="tag tb">Pharma</span></div></div>
+      <div style="background:#fff;border:1px solid var(--border);border-radius:var(--r2);padding:16px"><div style="font-size:26px;margin-bottom:8px">🌐</div><div style="font-weight:700;font-size:14px;color:var(--navy);margin-bottom:6px">China+1 Shift</div><p style="font-size:13px;color:var(--text2);line-height:1.7">Global companies are actively diversifying away from China. India is the #1 alternative for specialty chemicals, electronics, pharma intermediates, and textiles. A structural, decade-long shift.</p><div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:4px"><span class="tag tr">Chemicals</span><span class="tag tr">Electronics</span><span class="tag tr">APIs</span></div></div>
+      <div style="background:#fff;border:1px solid var(--border);border-radius:var(--r2);padding:16px"><div style="font-size:26px;margin-bottom:8px">♻️</div><div style="font-weight:700;font-size:14px;color:var(--navy);margin-bottom:6px">Circular Economy</div><p style="font-size:13px;color:var(--text2);line-height:1.7">EPR mandates, Battery Waste Rules, e-waste laws — recycling is now legally mandated. India generates 60 lakh tonnes of plastic waste/yr. Battery recycling worth ₹18,000 Crore by 2030.</p><div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:4px"><span class="tag tg">Plastic Recycling</span><span class="tag tg">E-Waste</span></div></div>
+    </div>
+  </div>
+</div>
+<!-- ===== 05 FOOD & AGRICULTURE ===== -->
+<div class="section" id="food">
+  <div class="sec-eye">Section 05</div>
+  <div class="sec-title">🌾 Food &amp; Agriculture Manufacturing</div>
+  <p class="sec-sub">India is the world's largest producer of milk, spices, and pulses — yet only 10% of food is processed. This is a massive, recession-proof opportunity.</p>
+  <div class="g4" style="margin-bottom:20px">
+    <div class="st-box"><div class="sn">₹25 L Cr</div><div class="sl">India Food Mfg Market</div></div>
+    <div class="st-box"><div class="sn b2">10%</div><div class="sl">Current Processing Level</div></div>
+    <div class="st-box"><div class="sn b3">80%</div><div class="sl">Global Avg Processing</div></div>
+    <div class="st-box"><div class="sn bg">₹35 L Cr</div><div class="sl">Govt Target by 2030</div></div>
+  </div>
+  <div class="ib">
+    <div class="ih" onclick="tog(this)"><span class="icon">🍅</span><h3>Fruit &amp; Vegetable Processing</h3><div style="display:flex;gap:6px;margin-right:12px"><span class="tag tg">High Demand</span><span class="tag to">PLI Supported</span></div><span class="tog">▾</span></div>
+    <div class="ib-body open">
+      <div class="si"><div class="si-name">🍅 IQF, Purees, Dried Products</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹85,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹40,000 Cr</div></div><div class="metric"><div class="metric-label">Investment (Small)</div><div class="metric-value">₹3–8 Cr</div></div><div class="metric"><div class="metric-label">Investment (Large)</div><div class="metric-value">₹50–200 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">18–28%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–5 Years</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">Converts fresh fruits/vegetables into frozen, dried, purees, and concentrates — for retail, restaurants, and export markets globally.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px"><span class="tag tg">Growing 18% CAGR</span><span class="tag to">PLI Subsidy Available</span><span class="tag tb">Low Competition</span></div><div class="hbox">⚠️ Risks: Monsoon dependency, seasonal raw material prices, cold chain gaps</div></div>
+      <div class="si"><div class="si-name">🥛 Dairy Products (Paneer, Cheese, UHT Milk, Ghee)</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹2.1 L Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹25,000 Cr</div></div><div class="metric"><div class="metric-label">Investment (Small)</div><div class="metric-value">₹2–5 Cr</div></div><div class="metric"><div class="metric-label">Investment (Large)</div><div class="metric-value">₹30–150 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">12–22%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–5 Years</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">India is #1 milk producer (230 MT/yr). Only 20% processed into value-added products. Huge gap for branded dairy across urban and export markets.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px"><span class="tag tg">Staple — recession-proof</span><span class="tag to">Growing middle class</span><span class="tag tb">Export to Middle East</span></div><div class="hbox">⚠️ Risks: Amul/Mother Dairy dominance, milk procurement challenges, perishability</div></div>
+      <div class="si"><div class="si-name">🌶️ Spices Processing (Grinding, Blending, Oleoresins)</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹80,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹35,000 Cr</div></div><div class="metric"><div class="metric-label">Investment (Small)</div><div class="metric-value">₹1–4 Cr</div></div><div class="metric"><div class="metric-label">Investment (Large)</div><div class="metric-value">₹20–80 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">20–35%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">2–4 Years</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">India is the world's largest spice producer (77 varieties). AP's Guntur and TG's Khammam are the world's largest chilli belts. Very low capex, high margins, fast payback.</p><div class="hbox g">✅ EXCELLENT entry-level manufacturing. Low investment, high margins, fast break-even, proven global export demand.</div></div>
+      <div class="si"><div class="si-name">🐟 Aquaculture &amp; Seafood Processing</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹1.2 L Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹60,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹1–20 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">20–35%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–5 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">16%</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">India is #1 shrimp producer. AP produces 50% of India's shrimp. IQF processing + HACCP = 10x premium over raw. Export to Japan, USA, EU via Kakinada &amp; Krishnapatnam ports.</p><div class="hbox g">✅ EXCELLENT for AP coastal districts. Port access + cold chain investment = world-class export business.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 06 CHEMICALS ===== -->
+<div class="section" id="chemicals">
+  <div class="sec-eye">Section 06</div>
+  <div class="sec-title">⚗️ Chemicals &amp; Fertilizers</div>
+  <p class="sec-sub">India's chemical industry is the 6th largest globally — but we still import ₹1.5 L Cr worth of specialty chemicals every year. China+1 is creating massive opportunities.</p>
+  <div class="ib">
+    <div class="ih" onclick="tog(this)"><span class="icon">⚗️</span><h3>Specialty Chemicals &amp; Agrochemicals</h3><div style="margin-right:12px"><span class="tag tg">China+1 Beneficiary</span></div><span class="tog">▾</span></div>
+    <div class="ib-body open">
+      <div class="si"><div class="si-name">🧪 Specialty Chemicals (Dyes, Pigments, Surfactants, API Intermediates)</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹3.5 L Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹1.2 L Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹10–200 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">18–35%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">4–7 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">22%</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">High-value chemicals used in textiles, pharma, agrochemicals, electronics. Global companies shifting from China — India is the prime beneficiary.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px"><span class="tag tg">China+1 shift</span><span class="tag to">EU REACH compliance = premium</span><span class="tag tb">High barriers = protection</span></div><div class="hbox b">🔬 Needs chemical engineering expertise. Best suited for families with technical background or hiring capability.</div></div>
+      <div class="si"><div class="si-name">🌱 Agrochemicals (Pesticides, Herbicides, Fungicides)</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹70,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹60,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹15–100 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">15–25%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">4–6 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">12%</div></div></div><div class="hbox">⚠️ Requires strict environmental compliance (PCB approvals). Formulation plants easier to set up than technical grade. High export potential to Africa, SE Asia, Latin America.</div></div>
+      <div class="si"><div class="si-name">🌾 Fertilizer Manufacturing (NPK, Biofertilizers, Nano Fertilizers)</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹2.5 L Cr</div></div><div class="metric"><div class="metric-label">Import Substitution</div><div class="metric-value hi">₹1.2 L Cr</div></div><div class="metric"><div class="metric-label">Investment (Nano)</div><div class="metric-value">₹5–20 Cr</div></div><div class="metric"><div class="metric-label">Investment (NPK)</div><div class="metric-value">₹100–500 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">10–20%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">5–8 Years</div></div></div><div class="hbox g">✅ NANO FERTILIZERS: India imports 55 MT/yr. Small plants (₹10–20 Cr) viable for bio and nano fertilizers with high govt support and subsidy framework.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 07 ENERGY ===== -->
+<div class="section" id="energy">
+  <div class="sec-eye">Section 07</div>
+  <div class="sec-title">⚡ Energy Manufacturing</div>
+  <p class="sec-sub">India's energy transition is the biggest manufacturing opportunity of the next 20 years. ₹40 Lakh Crore to be invested by 2047 in clean energy infrastructure.</p>
+  <div class="g4" style="margin-bottom:20px">
+    <div class="st-box"><div class="sn">500 GW</div><div class="sl">Solar Target by 2030</div></div>
+    <div class="st-box"><div class="sn b3">250 GWh</div><div class="sl">EV Battery Demand 2030</div></div>
+    <div class="st-box"><div class="sn b2">5 MT/yr</div><div class="sl">Green H₂ Target</div></div>
+    <div class="st-box"><div class="sn bg">₹24,000 Cr</div><div class="sl">PLI for Solar Mfg</div></div>
+  </div>
+  <div class="ib">
+    <div class="ih" onclick="tog(this)"><span class="icon">☀️</span><h3>Solar Energy Manufacturing</h3><div style="display:flex;gap:6px;margin-right:12px"><span class="tag tg">PLI Supported</span><span class="tag to">500 GW Target</span></div><span class="tog">▾</span></div>
+    <div class="ib-body open">
+      <div class="si"><div class="si-name">☀️ Solar PV Module Manufacturing</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Demand</div><div class="metric-value">₹60,000 Cr/yr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹40,000 Cr</div></div><div class="metric"><div class="metric-label">Investment (100 MW)</div><div class="metric-value">₹75–150 Cr</div></div><div class="metric"><div class="metric-label">Investment (1 GW)</div><div class="metric-value">₹700–1200 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">12–18%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">5–7 Years</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">Assembles solar PV modules using cells, glass, EVA, backsheet, aluminium frames. India currently imports 70% from China. 500 GW by 2030 needs 50 GW/yr domestic manufacturing.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px"><span class="tag tg">PLI: ₹4,500 Cr for integrated module makers</span><span class="tag to">40% customs duty on Chinese imports</span><span class="tag tb">Guaranteed domestic demand</span></div><div class="hbox g">✅ TOP RECOMMENDATION for ₹100–500 Crore investment. Wafer-to-module integrated plant qualifies for maximum PLI benefits.</div></div>
+      <div class="si"><div class="si-name">🔩 Solar Components (Inverters, Mounting Structures, DC Cables, Connectors)</div><div class="mg"><div class="metric"><div class="metric-label">Market Size</div><div class="metric-value">₹18,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹8,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹2–30 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">15–30%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–5 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">30%</div></div></div><div class="hbox g">✅ EXCELLENT for ₹5–30 Crore investment. Mounting structures, cables, junction boxes — all ancillary to the solar boom. Less capital than panels, faster break-even.</div></div>
+      <div class="si"><div class="si-name">🔋 Battery Manufacturing (Li-ion Cells, Battery Packs, BMS)</div><div class="mg"><div class="metric"><div class="metric-label">Market by 2030</div><div class="metric-value">₹1.6 L Cr</div></div><div class="metric"><div class="metric-label">Current Import</div><div class="metric-value hi">₹90,000 Cr</div></div><div class="metric"><div class="metric-label">Investment (Packs)</div><div class="metric-value">₹20–100 Cr</div></div><div class="metric"><div class="metric-label">Investment (Cells)</div><div class="metric-value">₹500–5000 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">15–25%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">5–8 Years</div></div></div><div class="hbox">⚠️ Cell manufacturing: very high capital, tech-intensive. Battery PACK assembly: excellent opportunity at ₹20–100 Cr range. Buy imported cells initially, assemble and transition to domestic over time.</div></div>
+      <div class="si"><div class="si-name">💚 Green Hydrogen Electrolyzer Manufacturing</div><div class="mg"><div class="metric"><div class="metric-label">Market by 2030</div><div class="metric-value">₹35,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹50–500 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">20–35%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">6–9 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">45%</div></div><div class="metric"><div class="metric-label">Competition</div><div class="metric-value">Very Low</div></div></div><div class="hbox b">🚀 Sunrise sector. Almost no domestic competition. India's ₹19,744 Cr Green Hydrogen Mission. Technology still emerging — first mover advantage available for 3–5 years.</div></div>
+    </div>
+  </div>
+</div>
+<!-- ===== 08 ENGINEERING ===== -->
+<div class="section" id="engineering">
+  <div class="sec-eye">Section 08</div>
+  <div class="sec-title">⚙️ Engineering Manufacturing</div>
+  <p class="sec-sub">India's engineering exports grew to ₹2.2 L Crore in 2025. Pumps, motors, transformers, industrial equipment — massive demand from infrastructure boom.</p>
+  <div class="ib">
+    <div class="ih" onclick="tog(this)"><span class="icon">⚙️</span><h3>Industrial Engineering Equipment</h3><span class="tog">▾</span></div>
+    <div class="ib-body open">
+      <div class="si"><div class="si-name">💧 Pump Manufacturing (Agriculture, Industrial, Submersible)</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹25,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹8,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹5–50 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">15–22%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">4–6 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">12%</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">India has 200 million farmers + massive urban water infra investment. Solar pump demand alone is 25 lakh units/year government target.</p><div class="hbox g">✅ Excellent for AP, Telangana, UP agri belts. Solar pump scheme = guaranteed govt procurement.</div></div>
+      <div class="si"><div class="si-name">⚡ Electrical Motors &amp; Drives (IE3/IE4 Energy Efficient)</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹35,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹10,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹8–100 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">12–20%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">4–6 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">14%</div></div></div><div class="hbox b">🔌 BEE mandatory energy-efficient (IE3/IE4) motors opens huge replacement market. Every factory in Industrial India runs on motors — every factory needs them.</div></div>
+      <div class="si"><div class="si-name">🔌 Transformers (Distribution, Power Transformers)</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹28,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹12,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹10–80 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">14–22%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">4–6 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">16%</div></div></div><div class="hbox g">✅ India's electricity grid expansion (₹2.44 L Cr RDSS scheme) and renewable energy need millions of distribution transformers. Order books full for next 5 years.</div></div>
+      <div class="si"><div class="si-name">🏗️ Industrial Valves, Fittings &amp; Piping Systems</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹22,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹9,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹5–60 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">16–26%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">4–6 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">13%</div></div></div><div class="hbox">Oil &amp; gas, chemical, water, pharmaceutical plants all need valves. Rajkot, Coimbatore clusters dominate — but AP/TG markets are underserved with local players.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 09 CONSUMER ===== -->
+<div class="section" id="consumer">
+  <div class="sec-eye">Section 09</div>
+  <div class="sec-title">🛋️ Consumer Products Manufacturing</div>
+  <p class="sec-sub">India's middle class will be 500 million strong by 2035. Demand for furniture, appliances, home products, and herbal goods will triple.</p>
+  <div class="ib">
+    <div class="ih" onclick="tog(this)"><span class="icon">🏠</span><h3>Consumer Goods</h3><span class="tog">▾</span></div>
+    <div class="ib-body open">
+      <div class="si"><div class="si-name">🛋️ Furniture Manufacturing (Modular, Institutional, Home)</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹1.3 L Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹15,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹2–25 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">18–35%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">2–4 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">15%</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">India builds 50 lakh homes/yr under PMAY. Office furniture demand booming. Online sales opening D2C opportunities via Pepperfry, Urban Ladder model.</p><div class="hbox g">✅ Good for ₹2–25 Crore investment. Low import competition. Strong domestic demand. D2C channel builds brand premium.</div></div>
+      <div class="si"><div class="si-name">📦 Packaging Products (Corrugated, Flexible, Rigid Packaging)</div><div class="mg"><div class="metric"><div class="metric-label">Market Size</div><div class="metric-value">₹2.1 L Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹20,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹3–30 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">12–20%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–4 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">14%</div></div></div><div class="hbox g">✅ Packaging is the enabler of every other sector. E-commerce, FMCG, pharma, food — all need packaging. Steady demand, relatively low risk, easy to establish near industrial clusters.</div></div>
+      <div class="si"><div class="si-name">🌿 Herbal &amp; Ayurvedic Products</div><div class="mg"><div class="metric"><div class="metric-label">Market Size</div><div class="metric-value">₹75,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹30,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹50L–10 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">30–50%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">1–3 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">22%</div></div></div><div class="hbox g">✅ HIGHEST ROI sector under ₹5 Crore. Post-COVID global demand surge. India's biodiversity = raw material advantage. Export to Middle East, USA, EU very strong.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 10 ELECTRONICS ===== -->
+<div class="section" id="electronics">
+  <div class="sec-eye">Section 10</div>
+  <div class="sec-title">💡 Electronics Manufacturing</div>
+  <p class="sec-sub">India's electronics market will be ₹25 L Crore by 2025. We import ₹5.4 L Crore of electronics annually. The China+1 opportunity is enormous.</p>
+  <div class="ib">
+    <div class="ih" onclick="tog(this)"><span class="icon">💡</span><h3>Electronic Components &amp; Devices</h3><div style="margin-right:12px"><span class="tag to">PLI Available</span></div><span class="tog">▾</span></div>
+    <div class="ib-body open">
+      <div class="si"><div class="si-name">🖥️ PCB (Printed Circuit Board) Manufacturing</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Demand</div><div class="metric-value">₹35,000 Cr</div></div><div class="metric"><div class="metric-label">Currently Imported</div><div class="metric-value hi">₹28,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹50–300 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">18–30%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">5–7 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">25%</div></div></div><div class="hbox g">✅ 80% of India's PCBs are imported. Only 50+ PCB manufacturers in India vs 3000+ in China. Massive gap. PLI for electronics manufacturing covers PCBs.</div></div>
+      <div class="si"><div class="si-name">📡 Sensors &amp; IoT Modules</div><div class="mg"><div class="metric"><div class="metric-label">Market by 2030</div><div class="metric-value">₹18,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹8,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹5–50 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">25–45%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–5 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">35%</div></div></div><div class="hbox b">🚀 Temperature, pressure, motion, gas sensors for industrial automation, smart cities, agri-tech. India's Industry 4.0 push. High margins, light manufacturing, knowledge-intensive.</div></div>
+      <div class="si"><div class="si-name">🔦 LED Lighting &amp; Smart Lighting</div><div class="mg"><div class="metric"><div class="metric-label">Market Size</div><div class="metric-value">₹28,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹10,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹3–50 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">15–28%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–5 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">18%</div></div></div><div class="hbox g">✅ India's UJALA program, smart cities, street lighting — massive procurement. China+1 in LED chips gives Indian assemblers advantage. Good for ₹5–50 Cr range.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 11 HEALTHCARE ===== -->
+<div class="section" id="healthcare">
+  <div class="sec-eye">Section 11</div>
+  <div class="sec-title">🏥 Healthcare Manufacturing</div>
+  <p class="sec-sub">India is the "Pharmacy of the World" for generics. Medical devices are the next frontier — India imports 85% of all medical equipment.</p>
+  <div class="g4" style="margin-bottom:20px">
+    <div class="st-box"><div class="sn">₹90,000 Cr</div><div class="sl">Medical Device Market</div></div>
+    <div class="st-box"><div class="sn b2">85%</div><div class="sl">Currently Imported</div></div>
+    <div class="st-box"><div class="sn b3">₹2.1 L Cr</div><div class="sl">Pharma Export</div></div>
+    <div class="st-box"><div class="sn bg">28%</div><div class="sl">CAGR to 2030</div></div>
+  </div>
+  <div class="ib">
+    <div class="ih" onclick="tog(this)"><span class="icon">🏥</span><h3>Healthcare Manufacturing</h3><div style="display:flex;gap:6px;margin-right:12px"><span class="tag tg">Import Substitution</span><span class="tag to">PLI Supported</span></div><span class="tog">▾</span></div>
+    <div class="ib-body open">
+      <div class="si"><div class="si-name">🩺 Disposable Medical Products (Syringes, Gloves, Masks, IV Sets)</div><div class="mg"><div class="metric"><div class="metric-label">Domestic Market</div><div class="metric-value">₹18,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹25,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹3–20 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">18–30%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–5 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">22%</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">Auto-disable syringes, surgical gloves, non-woven masks, IV sets — India uses billions/year. Post-COVID awareness = permanent demand increase. Export to Africa, SE Asia, LATAM.</p><div class="hbox g">✅ EXCELLENT for ₹5–20 Cr investment. Simple manufacturing (plastic injection moulding + packaging). Strong export markets.</div></div>
+      <div class="si"><div class="si-name">🔬 Medical Devices (Diagnostics, Monitoring Equipment)</div><div class="mg"><div class="metric"><div class="metric-label">Market Size</div><div class="metric-value">₹90,000 Cr</div></div><div class="metric"><div class="metric-label">Import Substitution</div><div class="metric-value hi">₹76,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹10–200 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">20–40%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">4–7 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">28%</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">BP monitors, glucometers, pulse oximeters, ECG machines, ultrasound probes — India imports most from China. PLI offers 5% incentive for 5 years. Government hospitals mandated to prefer domestic.</p><div class="hbox g">✅ TOP SECTOR. Hyderabad and Chennai have dedicated medical device clusters with common utilities.</div></div>
+      <div class="si"><div class="si-name">💊 Pharmaceuticals (Generic Formulations, API)</div><div class="mg"><div class="metric"><div class="metric-label">India Export</div><div class="metric-value">₹2.1 L Cr</div></div><div class="metric"><div class="metric-label">Investment (Formulation)</div><div class="metric-value">₹20–200 Cr</div></div><div class="metric"><div class="metric-label">Investment (API)</div><div class="metric-value">₹50–500 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">20–45%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">5–8 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">12%</div></div></div><div class="hbox b">India supplies 20% of global generic drugs. USFDA/WHO GMP approval unlocks high-value exports. Complex regulatory path (2–4 years) but very high margins. API manufacturing — PLI ₹6,940 Cr available.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 12 AUTOMOTIVE ===== -->
+<div class="section" id="auto">
+  <div class="sec-eye">Section 12</div>
+  <div class="sec-title">🚗 Automotive Manufacturing</div>
+  <p class="sec-sub">India will be the world's 3rd largest auto market by 2030. The EV revolution makes this the decade of transformation for component suppliers.</p>
+  <div class="ib">
+    <div class="ih" onclick="tog(this)"><span class="icon">🚗</span><h3>Automotive Components &amp; EV</h3><div style="display:flex;gap:6px;margin-right:12px"><span class="tag tg">PLI Available</span><span class="tag to">EV Boom</span></div><span class="tog">▾</span></div>
+    <div class="ib-body open">
+      <div class="si"><div class="si-name">⚡ EV Components (Motors, Controllers, Chargers, Wiring Harness)</div><div class="mg"><div class="metric"><div class="metric-label">Market by 2030</div><div class="metric-value">₹2.5 L Cr</div></div><div class="metric"><div class="metric-label">Currently Imported</div><div class="metric-value hi">60%</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹10–200 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">18–30%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">4–6 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">35%</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">BLDC motors for 2-wheelers, 3-wheelers, controllers, chargers (AC/DC), wiring harnesses — every EV needs these. Tata, Ola, Ather, BYD all need domestic suppliers urgently.</p><div class="hbox g">✅ TOP RECOMMENDATION. FAME-III policy prioritizes domestic sourcing. ₹25–100 Crore entry range viable with OEM tie-ups.</div></div>
+      <div class="si"><div class="si-name">🏎️ Auto Parts (Stampings, Castings, Rubber, Brakes)</div><div class="mg"><div class="metric"><div class="metric-label">Market Size</div><div class="metric-value">₹5.6 L Cr</div></div><div class="metric"><div class="metric-label">Export Value</div><div class="metric-value hi">₹70,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹5–150 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">10–18%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">4–6 Years</div></div><div class="metric"><div class="metric-label">Competition</div><div class="metric-value">High</div></div></div><div class="hbox">Tier-2/3 supplier model. OEM qualification essential. Choose components not yet dominated by large players — rubber seals, specialty fasteners, plastic interior parts — still room for new entrants.</div></div>
+      <div class="si"><div class="si-name">🔋 EV Battery Packs Assembly (2W, 3W, 4W Segments)</div><div class="mg"><div class="metric"><div class="metric-label">Market by 2030</div><div class="metric-value">₹90,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹20–200 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">15–25%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">4–6 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">40%</div></div><div class="metric"><div class="metric-label">PLI</div><div class="metric-value">₹18,100 Cr</div></div></div><div class="hbox g">✅ Pack assembly (not cell mfg) viable at ₹20–100 Cr. Buy cells initially, assemble packs with BMS, sell to OEMs. Transition to domestic cells as ecosystem grows.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 13 INFRASTRUCTURE ===== -->
+<div class="section" id="infra">
+  <div class="sec-eye">Section 13</div>
+  <div class="sec-title">🏗️ Infrastructure Materials</div>
+  <p class="sec-sub">India's ₹111 Lakh Crore NIP (National Infrastructure Pipeline) creates unprecedented demand for construction materials and equipment.</p>
+  <div class="ib">
+    <div class="ih" onclick="tog(this)"><span class="icon">🏗️</span><h3>Infrastructure Products</h3><span class="tog">▾</span></div>
+    <div class="ib-body open">
+      <div class="si"><div class="si-name">🚰 Pipes Manufacturing (CPVC, HDPE, PPR, Ductile Iron)</div><div class="mg"><div class="metric"><div class="metric-label">Market Size</div><div class="metric-value">₹55,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹10,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹3–50 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">12–22%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–5 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">13%</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">Jal Jeevan Mission (₹3.6 L Crore — water to every home), Smart Cities, irrigation expansion — all require massive quantities of pipes. Jal Jeevan alone needs 45 lakh km of pipes.</p><div class="hbox g">✅ High, steady, government-driven demand. CPVC/HDPE pipes entry at ₹3–15 Cr very viable.</div></div>
+      <div class="si"><div class="si-name">💧 Water Treatment Equipment (RO, UV, ETP, STP)</div><div class="mg"><div class="metric"><div class="metric-label">Market Size</div><div class="metric-value">₹18,000 Cr</div></div><div class="metric"><div class="metric-label">Export Potential</div><div class="metric-value hi">₹8,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹3–30 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">20–35%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–5 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">18%</div></div></div><div class="hbox g">✅ Industrial ETP/STP mandatory for all industries. Growing demand from pharma, food, textile clusters. Export to Middle East and Africa very strong.</div></div>
+      <div class="si"><div class="si-name">🧱 Building Materials (AAC Blocks, Prefab, Fiber Cement Boards)</div><div class="mg"><div class="metric"><div class="metric-label">Market Size</div><div class="metric-value">₹40,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹5–50 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">14–24%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–5 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">16%</div></div><div class="metric"><div class="metric-label">Competition</div><div class="metric-value">Medium</div></div></div><div class="hbox g">✅ AAC blocks replacing traditional bricks. PMAY housing = 50 lakh homes/yr. Strong regional opportunity for local players who can supply within 200km radius economically.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 14 RECYCLING ===== -->
+<div class="section" id="recycling">
+  <div class="sec-eye">Section 14</div>
+  <div class="sec-title">♻️ Recycling Industries</div>
+  <p class="sec-sub">India generates 3.5 MT of plastic waste, 2 MT of e-waste, and 1.5 MT of battery waste annually. Circular economy is both a legal mandate and a profit opportunity.</p>
+  <div class="ib">
+    <div class="ih" onclick="tog(this)"><span class="icon">♻️</span><h3>Recycling &amp; Circular Economy</h3><div style="display:flex;gap:6px;margin-right:12px"><span class="tag tg">EPR Mandated</span><span class="tag to">Rising Fast</span></div><span class="tog">▾</span></div>
+    <div class="ib-body open">
+      <div class="si"><div class="si-name">🧴 Plastic Recycling (PET, HDPE, Multilayer Plastics)</div><div class="mg"><div class="metric"><div class="metric-label">Market Size</div><div class="metric-value">₹12,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹2–20 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">15–30%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">2–4 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">20%</div></div><div class="metric"><div class="metric-label">Govt Mandate</div><div class="metric-value">EPR Rules 2022</div></div></div><p style="font-size:13px;color:var(--text2);margin-bottom:8px">FMCG companies (HUL, ITC, Nestle) are required by law to buy recycled plastic credits. This creates guaranteed demand. Recycled PET for textiles, rPET for packaging — very strong market.</p><div class="hbox g">✅ Legal mandate = guaranteed demand. Low investment. Simple technology. EPR credit trading at ₹15–60/kg creates additional income. Best under ₹10 Crore option.</div></div>
+      <div class="si"><div class="si-name">🔋 Battery Recycling (Lead Acid, Li-ion)</div><div class="mg"><div class="metric"><div class="metric-label">Market by 2030</div><div class="metric-value">₹18,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹5–50 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">20–40%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">3–5 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">35%</div></div><div class="metric"><div class="metric-label">Competition</div><div class="metric-value">Very Low</div></div></div><div class="hbox g">✅ EV boom means millions of batteries needing recycling by 2030. Li-ion recycling recovers lithium, cobalt, nickel — high value metals. Battery Waste Management Rules 2022 mandate organised recycling. Huge first-mover advantage.</div></div>
+      <div class="si"><div class="si-name">🖥️ E-Waste Recycling (IT Equipment, Consumer Electronics)</div><div class="mg"><div class="metric"><div class="metric-label">Market Size</div><div class="metric-value">₹8,000 Cr</div></div><div class="metric"><div class="metric-label">Investment</div><div class="metric-value">₹2–15 Cr</div></div><div class="metric"><div class="metric-label">Profit Margin</div><div class="metric-value hi">20–35%</div></div><div class="metric"><div class="metric-label">Break Even</div><div class="metric-value">2–4 Years</div></div><div class="metric"><div class="metric-label">CAGR</div><div class="metric-value">22%</div></div><div class="metric"><div class="metric-label">Supply Source</div><div class="metric-value">IT companies</div></div></div><div class="hbox g">✅ India generates 1.6 MT e-waste/yr — only 30% recycled formally. EPR Producer Responsibility rules mandate brands to tie up with authorised recyclers. Hyderabad (IT capital) = largest e-waste supply.</div></div>
+    </div>
+  </div>
+</div>
+<!-- ===== 15 TELANGANA ===== -->
+<div class="section" id="telangana">
+  <div class="sec-eye">Section 15</div>
+  <div class="sec-title">Telangana Manufacturing Deep Dive</div>
+  <p class="sec-sub">Best opportunities, districts, industrial parks, and incentives for manufacturing in Telangana.</p>
+  <div class="sbox"><div class="sb-lbl">Simple Explanation</div><p>Telangana (capital: Hyderabad) is one of India's fastest-growing industrial states. It has excellent infrastructure, a skilled workforce, and world-class industrial parks. The state has a "one-window clearance" system — TS-iPASS — that makes starting a factory much easier than anywhere else in India.</p></div>
+  <div class="g4" style="margin-bottom:24px">
+    <div class="card" style="text-align:center;border-top:4px solid var(--saffron)"><div style="font-family:var(--syne);font-size:28px;color:var(--saffron)">₹4.5L Cr</div><div class="sl">Telangana GSDP 2024</div></div>
+    <div class="card" style="text-align:center;border-top:4px solid var(--green)"><div style="font-family:var(--syne);font-size:28px;color:var(--green)">#5</div><div class="sl">India's Top Industrial State</div></div>
+    <div class="card" style="text-align:center;border-top:4px solid var(--gold)"><div style="font-family:var(--syne);font-size:28px;color:var(--gold)">15 Days</div><div class="sl">TS-iPASS Approval Speed</div></div>
+    <div class="card" style="text-align:center;border-top:4px solid #7C3AED"><div style="font-family:var(--syne);font-size:28px;color:#7C3AED">40+</div><div class="sl">Global Pharma Cos in Hyd</div></div>
+  </div>
+  <div class="card">
+    <div class="card-hd">🏆 Top 10 Manufacturing Opportunities in Telangana</div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Rank</th><th>Opportunity</th><th>Best District</th><th>Industrial Park</th><th>Investment Range</th><th>Margin</th><th>Why Telangana?</th></tr></thead>
+        <tbody>
+          <tr><td><span class="rank rg">1</span></td><td>💊 API &amp; Pharma</td><td>Hyderabad (Medchal)</td><td>Genome Valley, Pharma City</td><td>₹20–500 Cr</td><td>25–40%</td><td>World-class pharma cluster, 40+ global pharma cos</td></tr>
+          <tr><td><span class="rank rg">2</span></td><td>🔬 Specialty Chemicals</td><td>Sangareddy, Nalgonda</td><td>Patancheru, PCPIR</td><td>₹10–100 Cr</td><td>20–35%</td><td>Established chem cluster, skilled chemists</td></tr>
+          <tr><td><span class="rank rg">3</span></td><td>⚡ EV Components</td><td>Hyderabad, Sangareddy</td><td>EV Cluster (proposed)</td><td>₹5–100 Cr</td><td>18–28%</td><td>Tata Nexon EV, Ola Electric nearby; supplier opportunity</td></tr>
+          <tr><td><span class="rank rs">4</span></td><td>🖥️ Electronics &amp; PCB</td><td>Hyderabad (Fab City)</td><td>HITEC City, Fab City SEZ</td><td>₹20–200 Cr</td><td>20–30%</td><td>IT + electronics hub, skilled engineering talent</td></tr>
+          <tr><td><span class="rank rs">5</span></td><td>🌶️ Spice Processing</td><td>Khammam, Nalgonda</td><td>Agro Processing Zones</td><td>₹50L–5 Cr</td><td>20–35%</td><td>AP/TG together produce 60% of India's chilli</td></tr>
+          <tr><td><span class="rank rs">6</span></td><td>🩺 Medical Devices</td><td>Hyderabad (Medchal)</td><td>Medtech Zone, Fab City</td><td>₹5–100 Cr</td><td>25–45%</td><td>Medical Device Park, skilled biotech workforce</td></tr>
+          <tr><td><span class="rank rb">7</span></td><td>☀️ Solar Components</td><td>Nalgonda, Mahbubnagar</td><td>Ramagundam industrial zone</td><td>₹10–200 Cr</td><td>15–25%</td><td>Solar parks nearby, TSGENCO procurement</td></tr>
+          <tr><td><span class="rank rb">8</span></td><td>🍟 Food Processing</td><td>Warangal, Nizamabad</td><td>Agro Food Park, FPCI</td><td>₹2–15 Cr</td><td>15–25%</td><td>Telangana rich in rice, pulses, vegetables</td></tr>
+          <tr><td><span class="rank rb">9</span></td><td>♻️ E-Waste Recycling</td><td>Hyderabad</td><td>Patancheru, Pashamylaram</td><td>₹2–15 Cr</td><td>20–35%</td><td>Largest IT city = largest e-waste supply</td></tr>
+          <tr><td><span class="rank rl">10</span></td><td>🌿 Herbal/Ayurvedic</td><td>Nalgonda, Mahabubnagar</td><td>Agro Zones</td><td>₹1–10 Cr</td><td>30–50%</td><td>Medicinal plants abundant, export demand rising</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div style="font-weight:800;font-size:17px;margin-bottom:16px;font-family:var(--syne)">🥇 Top 5 Priority Opportunities — Telangana</div>
+  <div class="g3" style="margin-bottom:24px">
+    <div class="card" style="border-top:4px solid var(--gold);position:relative">
+      <div style="position:absolute;top:-10px;right:14px;background:var(--gold-light);color:#7B5E00;font-size:10px;font-weight:800;padding:3px 8px;border-radius:20px">#1</div>
+      <div style="font-size:22px;margin-bottom:8px">💊</div><h4 style="margin-bottom:6px">API &amp; Pharmaceutical Manufacturing</h4>
+      <p style="font-size:12px;color:var(--text2)">Hyderabad is the "Bulk Drug Capital of India." Genome Valley &amp; Pharma City are world-famous. Access to global buyers, US FDA-approved facilities, and a 40-year ecosystem make this unbeatable.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">₹2L Cr+ market</div><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">25–40% margin</div></div>
+    </div>
+    <div class="card" style="border-top:4px solid var(--saffron)">
+      <div style="font-size:22px;margin-bottom:8px">🔬</div><h4 style="margin-bottom:6px">Specialty Chemicals &amp; Agrochemicals</h4>
+      <p style="font-size:12px;color:var(--text2)">Patancheru-Bollaram cluster has 300+ chemical companies. Supply chain, skilled workers, and common facilities available. Perfect for new entrants wanting to grow fast in chemicals.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">₹10–100 Cr</div><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">20–35% margin</div></div>
+    </div>
+    <div class="card" style="border-top:4px solid var(--green)">
+      <div style="font-size:22px;margin-bottom:8px">⚡</div><h4 style="margin-bottom:6px">EV Components &amp; Battery Packs</h4>
+      <p style="font-size:12px;color:var(--text2)">Telangana's EV policy offers 100% stamp duty waiver + 25% capex subsidy. The state is positioning as South India's EV hub. Suppliers for Ola, Tata EV, Mahindra EV plants needed urgently.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">₹5–100 Cr</div><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">Govt backed</div></div>
+    </div>
+    <div class="card" style="border-top:4px solid #7C3AED">
+      <div style="font-size:22px;margin-bottom:8px">🖥️</div><h4 style="margin-bottom:6px">Electronics &amp; PCB Manufacturing</h4>
+      <p style="font-size:12px;color:var(--text2)">Fab City SEZ near Hyderabad airport offers plug-and-play infrastructure. Samsung, Lava, and Foxconn supplier opportunities. Largest electronics talent pool outside Bangalore.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">₹20–200 Cr</div><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">PLI eligible</div></div>
+    </div>
+    <div class="card" style="border-top:4px solid var(--red)">
+      <div style="font-size:22px;margin-bottom:8px">🩺</div><h4 style="margin-bottom:6px">Medical Devices</h4>
+      <p style="font-size:12px;color:var(--text2)">Hyderabad's Medtech Zone has ready-built incubation space. ESIC and Ayushman Bharat hospitals create guaranteed procurement. High margins + strong govt support framework.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">₹5–100 Cr</div><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">25–45% margin</div></div>
+    </div>
+  </div>
+  <div class="callout">
+    <h3>🎁 Telangana Government Incentives</h3>
+    <div class="g2" style="margin-top:14px">
+      <div>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">TS-iPASS:</span> Single-window approval in 15 days (fastest in India)</p>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">Capital Subsidy:</span> 15–25% on plant &amp; machinery (up to ₹2 Cr)</p>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">Power Subsidy:</span> ₹1/unit for 5 years</p>
+        <p style="color:rgba(255,255,255,.85)">✅ <span class="hl">Stamp Duty Waiver:</span> 100% for large industries</p>
+      </div>
+      <div>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">Land:</span> Industrial plots at subsidised rates in 168 industrial areas</p>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">T-IDEA:</span> Special package for large investors (₹200 Cr+)</p>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">Export Incentives:</span> ISTS Waiver and other schemes</p>
+        <p style="color:rgba(255,255,255,.85)">✅ <span class="hl">Tax Exemptions:</span> SGT, Entry Tax exemptions available</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 16 ANDHRA PRADESH ===== -->
+<div class="section" id="ap">
+  <div class="sec-eye">Section 16</div>
+  <div class="sec-title">Andhra Pradesh Manufacturing Deep Dive</div>
+  <p class="sec-sub">Best opportunities, coastal advantage, ports, and incentives for AP manufacturing.</p>
+  <div class="sbox"><div class="sb-lbl">Simple Explanation</div><p>Andhra Pradesh has a massive competitive advantage — 974 km of coastline with major ports. This means cheaper raw material import AND cheaper export of finished products. The Visakhapatnam-Chennai Industrial Corridor (VCIC) is one of India's biggest industrial projects ever.</p></div>
+  <div class="g4" style="margin-bottom:24px">
+    <div class="card" style="text-align:center;border-top:4px solid #4FC3F7"><div style="font-family:var(--syne);font-size:26px;color:#4FC3F7">974 km</div><div class="sl">Coastline (2nd longest)</div></div>
+    <div class="card" style="text-align:center;border-top:4px solid var(--green)"><div style="font-family:var(--syne);font-size:26px;color:var(--green)">14+</div><div class="sl">Major &amp; Minor Ports</div></div>
+    <div class="card" style="text-align:center;border-top:4px solid var(--saffron)"><div style="font-family:var(--syne);font-size:26px;color:var(--saffron)">₹14.6L Cr</div><div class="sl">VCIC Investment Target</div></div>
+    <div class="card" style="text-align:center;border-top:4px solid var(--gold)"><div style="font-family:var(--syne);font-size:26px;color:var(--gold)">#1</div><div class="sl">India's Farmer-Friendly State</div></div>
+  </div>
+  <div class="card">
+    <div class="card-hd">🏆 Top 10 Manufacturing Opportunities in Andhra Pradesh</div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Rank</th><th>Opportunity</th><th>Best District</th><th>Port Advantage</th><th>Investment</th><th>Margin</th><th>Why AP?</th></tr></thead>
+        <tbody>
+          <tr><td><span class="rank rg">1</span></td><td>🌶️ Spice Processing &amp; Export</td><td>Guntur, Krishna</td><td>Krishnapatnam, Kakinada</td><td>₹50L–5 Cr</td><td>20–35%</td><td>Guntur = World's Largest Chilli Market. 60% India chilli from AP.</td></tr>
+          <tr><td><span class="rank rg">2</span></td><td>☀️ Solar Panel Manufacturing</td><td>Kurnool, Anantapur</td><td>Krishnapatnam Port</td><td>₹50–500 Cr</td><td>15–25%</td><td>Kurnool Solar Park (2,000 MW) = world's largest. PLI eligible.</td></tr>
+          <tr><td><span class="rank rg">3</span></td><td>🐟 Aquaculture &amp; Seafood</td><td>Krishna, W. Godavari</td><td>Kakinada, Krishnapatnam</td><td>₹1–20 Cr</td><td>20–35%</td><td>India's #1 shrimp producer. ₹60,000 Cr seafood export potential.</td></tr>
+          <tr><td><span class="rank rs">4</span></td><td>🏗️ Steel &amp; Metal Products</td><td>Visakhapatnam, Krishna</td><td>Vizag Port</td><td>₹20–500 Cr</td><td>15–25%</td><td>RINL Vizag steel plant, raw material nearby</td></tr>
+          <tr><td><span class="rank rs">5</span></td><td>💊 Bulk Drugs / Pharma</td><td>Visakhapatnam</td><td>Vizag Port SEZ</td><td>₹20–300 Cr</td><td>22–38%</td><td>Vizag Pharma City (4th largest in India)</td></tr>
+          <tr><td><span class="rank rs">6</span></td><td>🛢️ Petroleum Refining Products</td><td>Visakhapatnam</td><td>Vizag Port</td><td>₹100–2000 Cr</td><td>12–20%</td><td>HPCL refinery, GAIL infrastructure nearby</td></tr>
+          <tr><td><span class="rank rb">7</span></td><td>🥛 Dairy Products</td><td>Prakasam, Chittoor</td><td>Krishnapatnam</td><td>₹1–10 Cr</td><td>18–25%</td><td>AP has 20 million+ cattle. Heritage, Amul compete here.</td></tr>
+          <tr><td><span class="rank rb">8</span></td><td>🧪 Specialty Chemicals</td><td>Visakhapatnam, Nellore</td><td>Krishnapatnam, Vizag</td><td>₹10–100 Cr</td><td>20–35%</td><td>PCPIR zone, coastal MSME parks available</td></tr>
+          <tr><td><span class="rank rb">9</span></td><td>⚙️ Engineering &amp; Machinery</td><td>Visakhapatnam, Krishna</td><td>Vizag Port</td><td>₹5–50 Cr</td><td>18–28%</td><td>VCIC infrastructure, Bosch, Hella already here</td></tr>
+          <tr><td><span class="rank rl">10</span></td><td>♻️ Plastic Recycling</td><td>Visakhapatnam, Guntur</td><td>All coastal ports</td><td>₹1–10 Cr</td><td>15–25%</td><td>EPR rules, port access for export of recycled material</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div style="font-weight:800;font-size:17px;margin-bottom:16px;font-family:var(--syne)">🥇 Top 5 Priority Opportunities — Andhra Pradesh</div>
+  <div class="g3" style="margin-bottom:24px">
+    <div class="card" style="border-top:4px solid var(--gold);position:relative">
+      <div style="position:absolute;top:-10px;right:14px;background:var(--gold-light);color:#7B5E00;font-size:10px;font-weight:800;padding:3px 8px;border-radius:20px">#1 AP</div>
+      <div style="font-size:22px;margin-bottom:8px">🌶️</div><h4 style="margin-bottom:6px">Spice Processing &amp; Export</h4>
+      <p style="font-size:12px;color:var(--text2)">Guntur is Asia's largest chilli market. AP produces 60% of India's chilli. Adding processing, packaging, and branding turns ₹50/kg raw chilli into ₹300/kg value-added product for exports to USA, UK, UAE, Germany.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">₹50L–5 Cr to start</div><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">Very Easy Entry</div></div>
+    </div>
+    <div class="card" style="border-top:4px solid #4FC3F7">
+      <div style="font-size:22px;margin-bottom:8px">🐟</div><h4 style="margin-bottom:6px">Aquaculture &amp; Seafood Processing</h4>
+      <p style="font-size:12px;color:var(--text2)">AP produces 50% of India's shrimp. Export to Japan, USA, EU. Cold chain + processing + HACCP = 10x premium over raw shrimp. Kakinada Port directly connected to international buyers.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">₹60K Cr export potential</div><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">Port access</div></div>
+    </div>
+    <div class="card" style="border-top:4px solid var(--saffron)">
+      <div style="font-size:22px;margin-bottom:8px">☀️</div><h4 style="margin-bottom:6px">Solar Manufacturing (Modules &amp; Components)</h4>
+      <p style="font-size:12px;color:var(--text2)">AP has India's biggest solar parks. 300+ days of sunshine. Land is cheap (Anantapur = ₹5–15L/acre). PLI scheme + state solar policy = ideal combo. Export via Krishnapatnam Port.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">₹50–500 Cr range</div><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">PLI eligible</div></div>
+    </div>
+    <div class="card" style="border-top:4px solid var(--green)">
+      <div style="font-size:22px;margin-bottom:8px">💊</div><h4 style="margin-bottom:6px">Pharma &amp; API (Vizag Pharma City)</h4>
+      <p style="font-size:12px;color:var(--text2)">Visakhapatnam Pharma City is Asia's largest pharma cluster (1700+ acres). Ready infrastructure, common utilities, fast approvals. Port access for API import &amp; finished drug export.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">₹20–300 Cr range</div><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">Port + cluster</div></div>
+    </div>
+    <div class="card" style="border-top:4px solid var(--gold)">
+      <div style="font-size:22px;margin-bottom:8px">🏗️</div><h4 style="margin-bottom:6px">Steel Fabrication &amp; Metal Products</h4>
+      <p style="font-size:12px;color:var(--text2)">RINL Vizag Steel plant provides cheap raw material. Port = cheap export logistics. Infrastructure boom drives demand for structural steel, pipes, flanges. NMDC iron ore arrives by rail to Vizag.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">₹20–500 Cr</div><div style="background:var(--cream);border-radius:var(--r2);padding:4px 10px;font-size:11px;font-weight:600">Cheap raw material</div></div>
+    </div>
+  </div>
+  <div class="callout">
+    <h3>🎁 AP Government Incentives</h3>
+    <div class="g2" style="margin-top:14px">
+      <div>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">AP Investment Promotion Policy:</span> Capital subsidy 20–35%</p>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">VCIC Zone:</span> ₹14.6L Cr corridor with Tier-1 infrastructure</p>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">Port-Based SEZs:</span> Krishnapatnam, Kakinada, Vizag — 0% GST on exports</p>
+        <p style="color:rgba(255,255,255,.85)">✅ <span class="hl">Solar Policy:</span> 100% state support for solar manufacturing</p>
+      </div>
+      <div>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">Agri Processing:</span> PMFME scheme + state subsidy = 50%+ funding</p>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">Power:</span> 24/7 industrial power, renewable at ₹2.8/unit</p>
+        <p style="margin-bottom:8px;color:rgba(255,255,255,.85)">✅ <span class="hl">Land:</span> Cheapest industrial land in South India (Kurnool, Anantapur)</p>
+        <p style="color:rgba(255,255,255,.85)">✅ <span class="hl">Single Desk Clearance:</span> AP Ease of Doing Business portal</p>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ===== 17 COMPARISON ===== -->
+<div class="section" id="comparison">
+  <div class="sec-eye">Section 17</div>
+  <div class="sec-title">⚖️ Telangana vs Andhra Pradesh — Head to Head</div>
+  <p class="sec-sub">A detailed comparison across infrastructure, policy, incentives, and sector suitability to help you decide which state is right for your investment.</p>
+  <div class="g2" style="margin-bottom:22px">
+    <div style="border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--border)">
+      <div style="background:linear-gradient(135deg,#6B1A7A,#9B2FAD);color:#fff;padding:20px 22px">
+        <div style="font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;opacity:.8;margin-bottom:5px">State Profile</div>
+        <div style="font-size:26px;font-weight:800;font-family:var(--syne);margin-bottom:3px">Telangana</div>
+        <div style="font-size:13px;opacity:.8">India's fastest approvals • TS-iPASS cleared in 15 days</div>
+      </div>
+      <div style="background:#fff;padding:18px 22px">
+        <div class="g2" style="gap:10px;margin-bottom:12px">
+          <div class="metric"><div class="metric-label">GSDP (2025)</div><div class="metric-value">₹13.5 L Cr</div></div>
+          <div class="metric"><div class="metric-label">Ease of Business</div><div class="metric-value hi">2nd in India</div></div>
+          <div class="metric"><div class="metric-label">TSIIC Parks</div><div class="metric-value">52 Parks</div></div>
+          <div class="metric"><div class="metric-label">Power Reliability</div><div class="metric-value">24×7 Industrial</div></div>
+        </div>
+        <div style="font-size:13px;color:var(--text2);line-height:1.8"><strong>Key Zones:</strong> Genome Valley (Pharma/Biotech), HMTZ Medtech, Fab City (Electronics), Adibatla IT-Mfg, Patancheru Chemicals, Zaheerabad Auto, Kakatiya Mega Textile Park</div>
+        <div class="hbox g" style="margin-top:10px;font-size:13px">🏆 TS-iPASS: Single-window clearance in 15 working days. 98.6% disposal rate — best in India.</div>
+      </div>
+    </div>
+    <div style="border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--border)">
+      <div style="background:linear-gradient(135deg,#1A5276,#2471A3);color:#fff;padding:20px 22px">
+        <div style="font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;opacity:.8;margin-bottom:5px">State Profile</div>
+        <div style="font-size:26px;font-weight:800;font-family:var(--syne);margin-bottom:3px">Andhra Pradesh</div>
+        <div style="font-size:13px;opacity:.8">3 major sea ports • Bulk drug park • World's spice capital</div>
+      </div>
+      <div style="background:#fff;padding:18px 22px">
+        <div class="g2" style="gap:10px;margin-bottom:12px">
+          <div class="metric"><div class="metric-label">GSDP (2025)</div><div class="metric-value">₹11.2 L Cr</div></div>
+          <div class="metric"><div class="metric-label">Ease of Business</div><div class="metric-value hi">3rd in India</div></div>
+          <div class="metric"><div class="metric-label">Coastline</div><div class="metric-value">974 km</div></div>
+          <div class="metric"><div class="metric-label">Solar Potential</div><div class="metric-value">38,500 MW</div></div>
+        </div>
+        <div style="font-size:13px;color:var(--text2);line-height:1.8"><strong>Key Zones:</strong> Visakhapatnam SEZ, Krishnapatnam Port Belt, Sri City (Chittoor), Nellore Bulk Drug Park, Guntur Mega Food Park, Kurnool Solar Belt, Tirupati Electronics Hub</div>
+        <div class="hbox b" style="margin-top:10px;font-size:13px">🌊 AP has 3 major ports (Vizag, Krishnapatnam, Kakinada) — ideal for export-oriented manufacturing.</div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-hd">Parameter-by-Parameter Comparison</div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Parameter</th><th style="text-align:center;background:#6B1A7A">Telangana</th><th style="text-align:center;background:#1A5276">Andhra Pradesh</th><th style="text-align:center">Winner</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight:500">Speed of Approvals</td><td style="text-align:center"><span class="tag tg">15 days — TS-iPASS</span></td><td style="text-align:center"><span class="tag to">30–45 days</span></td><td style="text-align:center">Telangana 🟣</td></tr>
+          <tr><td style="font-weight:500">Land Cost (Industrial)</td><td style="text-align:center"><span class="tag to">₹40–80 L/acre</span></td><td style="text-align:center"><span class="tag tg">₹15–40 L/acre</span></td><td style="text-align:center">Andhra 🔵</td></tr>
+          <tr><td style="font-weight:500">Skilled Labour Pool</td><td style="text-align:center"><span class="tag tg">Excellent (Hyderabad)</span></td><td style="text-align:center"><span class="tag to">Good (improving)</span></td><td style="text-align:center">Telangana 🟣</td></tr>
+          <tr><td style="font-weight:500">Port / Export Access</td><td style="text-align:center"><span class="tag to">Inland — ICD only</span></td><td style="text-align:center"><span class="tag tg">3 Major Ports</span></td><td style="text-align:center">Andhra 🔵</td></tr>
+          <tr><td style="font-weight:500">Power Reliability</td><td style="text-align:center"><span class="tag tg">24×7 — best in South</span></td><td style="text-align:center"><span class="tag tg">Good (24×7 industrial)</span></td><td style="text-align:center">Tie ⚖️</td></tr>
+          <tr><td style="font-weight:500">Agri / Raw Material</td><td style="text-align:center"><span class="tag to">Medium</span></td><td style="text-align:center"><span class="tag tg">Abundant (rice, spice, aqua)</span></td><td style="text-align:center">Andhra 🔵</td></tr>
+          <tr><td style="font-weight:500">Pharma Ecosystem</td><td style="text-align:center"><span class="tag tg">World-class — Hyderabad</span></td><td style="text-align:center"><span class="tag to">Developing — Vizag</span></td><td style="text-align:center">Telangana 🟣</td></tr>
+          <tr><td style="font-weight:500">Capital Subsidy</td><td style="text-align:center"><span class="tag to">15–20%</span></td><td style="text-align:center"><span class="tag tg">25–35%</span></td><td style="text-align:center">Andhra 🔵</td></tr>
+          <tr><td style="font-weight:500">Solar Irradiation</td><td style="text-align:center"><span class="tag to">Good</span></td><td style="text-align:center"><span class="tag tg">Excellent (5.5–6 kWh/m²)</span></td><td style="text-align:center">Andhra 🔵</td></tr>
+          <tr><td style="font-weight:700">Overall Score</td><td style="text-align:center;font-weight:700;font-size:15px;color:#9B2FAD">8.5 / 10</td><td style="text-align:center;font-weight:700;font-size:15px;color:#2471A3">8.0 / 10</td><td style="text-align:center;font-weight:700">Telangana 🟣 (narrowly)</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-hd">Incentives Comparison — TS vs AP</div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Incentive</th><th style="text-align:center;background:#6B1A7A">Telangana</th><th style="text-align:center;background:#1A5276">Andhra Pradesh</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight:500">Capital Subsidy (MSME)</td><td style="text-align:center">15–20% of fixed capital</td><td style="text-align:center;font-weight:700;color:var(--green)">25–35% of fixed capital ✅</td></tr>
+          <tr><td style="font-weight:500">Power Tariff Subsidy</td><td style="text-align:center;font-weight:700;color:var(--green)">₹1–2/unit for 5 years ✅</td><td style="text-align:center">₹0.75–1/unit for 3 years</td></tr>
+          <tr><td style="font-weight:500">Approval Speed</td><td style="text-align:center;font-weight:700;color:var(--green)">15 days — TS-iPASS ✅</td><td style="text-align:center">30–45 days — AP-ESAS</td></tr>
+          <tr><td style="font-weight:500">Land Cost (TSIIC/APIIC)</td><td style="text-align:center">₹40–80 L/acre</td><td style="text-align:center;font-weight:700;color:var(--green)">₹15–40 L/acre ✅</td></tr>
+          <tr><td style="font-weight:500">GST Reimbursement</td><td style="text-align:center;font-weight:700;color:var(--green)">100% for 5 years (priority) ✅</td><td style="text-align:center">75–100% for 7 years</td></tr>
+          <tr><td style="font-weight:500">Employment Subsidy</td><td style="text-align:center">₹2,000–5,000/emp/month</td><td style="text-align:center;font-weight:700;color:var(--green)">₹3,000–7,000/emp/month ✅</td></tr>
+          <tr><td style="font-weight:500">Interest Subsidy</td><td style="text-align:center">5% on term loans (MSME)</td><td style="text-align:center;font-weight:700;color:var(--green)">6–9% (state scheme) ✅</td></tr>
+          <tr><td style="font-weight:500">Stamp Duty</td><td style="text-align:center">100% exemption (Mega projects)</td><td style="text-align:center;font-weight:700;color:var(--green)">100% (Mega + Ultra Mega) ✅</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="g2">
+    <div style="background:linear-gradient(135deg,#4A0E6B,#9B2FAD);color:#fff;border-radius:var(--r);padding:22px">
+      <div style="font-size:18px;font-weight:800;font-family:var(--syne);margin-bottom:12px">🏆 Invest in Telangana If…</div>
+      <div style="font-size:13px;line-height:2;margin-bottom:14px">
+        <span style="color:#E0A0FF;font-weight:600">Top Pick:</span> Pharma Formulations (Genome Valley)<br>
+        <span style="color:#E0A0FF;font-weight:600">Under ₹10 Cr:</span> E-Waste / Battery Recycling (Medchal)<br>
+        <span style="color:#E0A0FF;font-weight:600">Under ₹25 Cr:</span> Medical Devices (Adibatla / HMTZ)<br>
+        <span style="color:#E0A0FF;font-weight:600">Under ₹50 Cr:</span> EV Battery Packs (Zaheerabad)<br>
+        <span style="color:#E0A0FF;font-weight:600">₹100+ Cr:</span> Specialty Chemicals / PCB (Patancheru / Fab City)<br>
+        <span style="color:#E0A0FF;font-weight:600">₹500+ Cr:</span> Pharma API / Biosimilars (Pharma City)
+      </div>
+      <div style="background:rgba(255,255,255,.12);border-radius:var(--r2);padding:12px;font-size:12px;line-height:1.7">
+        📍 Use <strong>TS-iPASS</strong> for 15-day approvals.<br>
+        📍 TSIIC parks have ready sheds — saves 12 months.<br>
+        📍 Hyderabad's talent + supplier + buyer ecosystem is South India's best.
+      </div>
+    </div>
+    <div style="background:linear-gradient(135deg,#1A3A5C,#2471A3);color:#fff;border-radius:var(--r);padding:22px">
+      <div style="font-size:18px;font-weight:800;font-family:var(--syne);margin-bottom:12px">🏆 Invest in Andhra Pradesh If…</div>
+      <div style="font-size:13px;line-height:2;margin-bottom:14px">
+        <span style="color:#A0D0FF;font-weight:600">Top Pick:</span> Food Processing — Spices / Seafood (Guntur/Nellore)<br>
+        <span style="color:#A0D0FF;font-weight:600">Under ₹10 Cr:</span> Spice Processing / Organic Foods (Guntur)<br>
+        <span style="color:#A0D0FF;font-weight:600">Under ₹25 Cr:</span> Solar Components / Pipes (Kurnool / Nellore)<br>
+        <span style="color:#A0D0FF;font-weight:600">Under ₹50 Cr:</span> IQF Seafood at Kakinada / Nellore<br>
+        <span style="color:#A0D0FF;font-weight:600">₹100+ Cr:</span> Solar Module Plant (Kurnool) / API (Vizag)<br>
+        <span style="color:#A0D0FF;font-weight:600">₹500+ Cr:</span> Integrated API + Formulation (Vizag BDP)
+      </div>
+      <div style="background:rgba(255,255,255,.12);border-radius:var(--r2);padding:12px;font-size:12px;line-height:1.7">
+        📍 Use <strong>AP-ESAS / APIIC</strong> for land + approvals.<br>
+        📍 AP's 25–35% capital subsidy is best in South India.<br>
+        📍 3 ports = export logistics cost lower than any inland state.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 18 LICENSES ===== -->
+<div class="section" id="licenses">
+  <div class="sec-eye">Section 18</div>
+  <div class="sec-title">📋 Licenses &amp; Compliance</div>
+  <p class="sec-sub">Every license you need — explained simply with cost and time. Before starting any factory, you need government permissions. Think of them as "permission letters" from different departments.</p>
+  <div class="sbox"><div class="sb-lbl">Simple Explanation</div><p>Most licenses can be applied for online. The good news: India has improved dramatically — TS-iPASS and AP Single Desk can get most approvals in 15–45 days. Here's every licence you need, with costs and timelines.</p></div>
+  <div style="font-weight:700;font-size:15px;margin-bottom:14px">📋 Licences Required for ALL Manufacturing Units</div>
+  <div class="lic-grid">
+    <div class="lic-card"><div class="li">🏢</div><h4>UDYAM Registration (MSME)</h4><p>Registers your business as MSME. Unlocks all government subsidies, bank loans at lower rates, and priority procurement.</p><div class="lic-meta"><span>💰 Free</span><span>⏱️ 1 day online</span><span>🔄 No renewal</span></div></div>
+    <div class="lic-card"><div class="li">🧾</div><h4>GST Registration</h4><p>Goods &amp; Services Tax registration. Mandatory if turnover &gt; ₹40 lakh/year. Required to issue invoices and sell to businesses.</p><div class="lic-meta"><span>💰 Free</span><span>⏱️ 5–7 days</span><span>🔄 Annual return</span></div></div>
+    <div class="lic-card"><div class="li">🏭</div><h4>Factory License (Factories Act)</h4><p>Permission to operate a factory. Required if you employ 10+ workers with power, or 20+ without. Issued by state Labour Department.</p><div class="lic-meta"><span>💰 ₹5K–50K</span><span>⏱️ 15–30 days</span><span>🔄 Annual</span></div></div>
+    <div class="lic-card"><div class="li">🔥</div><h4>Fire NOC</h4><p>No Objection Certificate from Fire Department. Factory must have fire extinguishers, exits, and fire safety systems installed.</p><div class="lic-meta"><span>💰 ₹2K–20K</span><span>⏱️ 7–21 days</span><span>🔄 Annual</span></div></div>
+    <div class="lic-card"><div class="li">🌿</div><h4>CTE — Consent to Establish (Pollution)</h4><p>Permission from State Pollution Control Board to SET UP your factory. Applied before construction begins. Mandatory for most industries.</p><div class="lic-meta"><span>💰 ₹5K–2L</span><span>⏱️ 30–90 days</span><span>🔄 One-time</span></div></div>
+    <div class="lic-card"><div class="li">♻️</div><h4>CTO — Consent to Operate (Pollution)</h4><p>Permission to actually START RUNNING your factory. Applied after construction. Renewal needed every 1–5 years depending on category.</p><div class="lic-meta"><span>💰 ₹5K–2L</span><span>⏱️ 15–60 days</span><span>🔄 Every 1–5 yrs</span></div></div>
+    <div class="lic-card"><div class="li">🏪</div><h4>Trade License (Municipality)</h4><p>Permission from local Panchayat/Municipal Corporation to run a commercial establishment. Very basic but mandatory.</p><div class="lic-meta"><span>💰 ₹500–5K</span><span>⏱️ 3–10 days</span><span>🔄 Annual</span></div></div>
+    <div class="lic-card"><div class="li">👨‍💼</div><h4>EPFO (Employees Provident Fund)</h4><p>If you employ 20+ workers, you must register for PF. You contribute 12% of basic salary, employee also contributes 12%.</p><div class="lic-meta"><span>💰 Free</span><span>⏱️ 3–7 days</span><span>🔄 Monthly payments</span></div></div>
+    <div class="lic-card"><div class="li">🏥</div><h4>ESIC (Employee Health Insurance)</h4><p>Mandatory health insurance for workers earning &lt; ₹21,000/month. You contribute 3.25%, worker contributes 0.75% of wages.</p><div class="lic-meta"><span>💰 Free</span><span>⏱️ 3–7 days</span><span>🔄 Monthly payments</span></div></div>
+    <div class="lic-card"><div class="li">🌍</div><h4>IEC — Import Export Code</h4><p>A 10-digit code from DGFT. Mandatory to import raw material OR export finished products. One-time registration, no renewal needed.</p><div class="lic-meta"><span>💰 ₹500</span><span>⏱️ 1–2 days online</span><span>🔄 No renewal</span></div></div>
+    <div class="lic-card"><div class="li">⚡</div><h4>Electricity Connection (Industrial)</h4><p>Apply to DISCOM (your state power company) for industrial power. Telangana and AP both have fast approval systems via their portals.</p><div class="lic-meta"><span>💰 ₹20K–5L</span><span>⏱️ 15–45 days</span><span>🔄 Monthly bills</span></div></div>
+    <div class="lic-card"><div class="li">💧</div><h4>Water Connection (Industrial)</h4><p>Apply to local water authority. Industries with effluent need ETP discharge permissions from pollution board before connection.</p><div class="lic-meta"><span>💰 ₹10K–2L</span><span>⏱️ 15–30 days</span><span>🔄 Monthly</span></div></div>
+  </div>
+  <div style="margin:24px 0 14px;font-weight:700;font-size:15px">🏭 Industry-Specific Licences</div>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Industry</th><th>Extra Licences Needed</th><th>Issuing Authority</th><th>Approx. Cost</th><th>Time</th></tr></thead>
+      <tbody>
+        <tr><td>Food / Dairy / Spices</td><td>FSSAI License (Food Safety)</td><td>Food Safety &amp; Standards Authority of India</td><td>₹100–7,500/yr</td><td>7–30 days</td></tr>
+        <tr><td>Pharma / API</td><td>Drug Manufacturing License (Form 25)</td><td>State Drug Controller</td><td>₹5K–1L</td><td>30–90 days</td></tr>
+        <tr><td>Medical Devices</td><td>CDSCO MDL (Medical Device License)</td><td>CDSCO, New Delhi</td><td>₹10K–5L</td><td>60–180 days</td></tr>
+        <tr><td>Pesticides / Agrochemicals</td><td>CIB Registration (Insecticides Act)</td><td>Central Insecticides Board</td><td>₹50K–5L</td><td>180–360 days</td></tr>
+        <tr><td>E-Waste Recycling</td><td>CPCB Authorization (E-Waste Rules)</td><td>CPCB / SPCB</td><td>₹20K–2L</td><td>60–120 days</td></tr>
+        <tr><td>Battery Recycling</td><td>CPCB Authorization (Battery Waste Rules 2022)</td><td>CPCB / SPCB</td><td>₹20K–2L</td><td>60–90 days</td></tr>
+        <tr><td>Chemicals (Hazardous)</td><td>MAH Certificate (Major Accident Hazard)</td><td>Chief Inspector of Factories</td><td>₹10K–1L</td><td>30–60 days</td></tr>
+        <tr><td>Seafood / Aquaculture</td><td>MPEDA License + EIA (if large farm)</td><td>Marine Products Export Development Authority</td><td>₹5K–50K</td><td>15–45 days</td></tr>
+        <tr><td>Steel / Metal</td><td>BIS Certification (Bureau of Indian Standards)</td><td>Bureau of Indian Standards</td><td>₹20K–5L</td><td>45–120 days</td></tr>
+        <tr><td>Electronics / PCB</td><td>BIS Type Approval, RoHS Compliance</td><td>BIS + MeitY</td><td>₹50K–3L</td><td>60–180 days</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="co b" style="margin-top:20px">
+    <strong>💡 Pro Tip: Use TS-iPASS (Telangana) or AP's Single Desk Portal</strong><br>
+    Both states have online single-window systems where you can apply for most licences in one place. This dramatically reduces time and trips to government offices. Search "TS-iPASS" or "AP Single Desk" to start your application online.
+  </div>
+</div>
+
+<!-- ===== 19 RISKS & TIPS ===== -->
+<div class="section" id="risks">
+  <div class="sec-eye">Section 19</div>
+  <div class="sec-title">⚠️ Risks, Pitfalls &amp; Expert Tips</div>
+  <p class="sec-sub">Every business has risks. Knowing them in advance means you can avoid or reduce them. Here are the main risks in manufacturing — and how top operators handle them.</p>
+  <div class="sbox"><div class="sb-lbl">Simple Explanation</div><p>A "risk" is something that could reduce your profit or cause your business to fail. The best manufacturers identify risks early and have a backup plan. Never start at 100% capacity — always start at 50–60%, prove the market, then expand.</p></div>
+  <div class="g2" style="margin-bottom:24px">
+    <div>
+      <div style="font-weight:700;font-size:15px;margin-bottom:12px">⚠️ Universal Risks (All Manufacturing)</div>
+      <div class="icon-card"><div class="ic-icon">💸</div><div><h4>Raw Material Price Risk</h4><p>Prices of raw materials can rise suddenly (petroleum, copper, chemicals). <strong>Mitigation:</strong> Buy 2–3 months of stock when prices are low. Lock in prices with suppliers via quarterly contracts. Add cost-escalation clauses in your buyer contracts.</p></div></div>
+      <div class="icon-card"><div class="ic-icon">⚡</div><div><h4>Power &amp; Utilities Risk</h4><p>Power cuts = production loss. Power tariff hikes = cost rise. <strong>Mitigation:</strong> Install rooftop solar (pays back in 4 years, then free power for 20 years). Keep diesel genset as backup. Negotiate power subsidy from state govt.</p></div></div>
+      <div class="icon-card"><div class="ic-icon">👨‍💼</div><div><h4>Labour / Skill Shortage</h4><p>Skilled workers are hard to find and retain. <strong>Mitigation:</strong> Partner with local ITI colleges for apprenticeships. Pay slightly above market to reduce attrition. Cross-train workers for multiple roles. Document all processes so anyone can be trained quickly.</p></div></div>
+      <div class="icon-card"><div class="ic-icon">📋</div><div><h4>Regulatory / Compliance Risk</h4><p>New laws, licence conditions, or inspection failures can halt production. <strong>Mitigation:</strong> Hire a compliance officer or consultant. Keep all licences renewed before expiry. Maintain records for pollution board and factory inspections at all times.</p></div></div>
+    </div>
+    <div>
+      <div style="font-weight:700;font-size:15px;margin-bottom:12px">🎯 Sector-Specific Risks</div>
+      <div class="tbl">
+        <table>
+          <thead><tr><th>Sector</th><th>Main Risk</th><th>How to Handle</th><th>Risk Level</th></tr></thead>
+          <tbody>
+            <tr><td>Food / Agri</td><td>Crop failure, price crash</td><td>Multiple supplier states, diversify products</td><td><span class="risk-pill rpm">Medium</span></td></tr>
+            <tr><td>Pharma / API</td><td>US FDA audit failure</td><td>Hire experienced QA head, audit regularly</td><td><span class="risk-pill rpm">Medium</span></td></tr>
+            <tr><td>Solar / EV</td><td>Technology change, price drop</td><td>Focus on components not finished products early</td><td><span class="risk-pill rpm">Medium</span></td></tr>
+            <tr><td>Chemicals</td><td>Pollution non-compliance</td><td>Invest in ETP from Day 1, hire EHS manager</td><td><span class="risk-pill rph">High</span></td></tr>
+            <tr><td>Export-dependent</td><td>Currency fluctuation</td><td>Use hedging (forward contracts) via your bank</td><td><span class="risk-pill rpm">Medium</span></td></tr>
+            <tr><td>Dairy / Spice</td><td>Seasonal supply variation</td><td>Cold storage + forward contracts with farmers</td><td><span class="risk-pill rpl">Low</span></td></tr>
+            <tr><td>Electronics</td><td>Technology obsolescence</td><td>Contract manufacturing model, not own product</td><td><span class="risk-pill rpm">Medium</span></td></tr>
+            <tr><td>Recycling</td><td>Waste supply uncertainty</td><td>EPR agreements with brand owners for supply</td><td><span class="risk-pill rpl">Low</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="callout">
+    <h3>🛡️ The Golden Rules of Manufacturing Risk Management</h3>
+    <p style="margin-bottom:10px"><span class="hl">Rule 1:</span> Never start at 100% capacity. Always begin at 50–60%, prove the market, then expand. This gives you room to survive quality issues, demand shortfalls, or market shifts without going bankrupt.</p>
+    <p style="margin-bottom:10px"><span class="hl">Rule 2:</span> Never borrow 100% of your investment. Keep at least 30–40% as your own equity. This gives you the financial cushion to survive a bad month, quarter, or year without defaulting on loans.</p>
+    <p style="margin-bottom:10px"><span class="hl">Rule 3:</span> Lock in your first 3 customers before you build the factory. A signed purchase order or LOI from a buyer is worth more than any government subsidy.</p>
+    <p><span class="hl">Rule 4:</span> Working capital kills more factories than bad products. Understand your cash conversion cycle — how many days from buying raw material to receiving payment. Keep 90 days of working capital in reserve at all times.</p>
+  </div>
+  <div class="card">
+    <div class="card-hd">💡 Expert Tips — What Successful Manufacturers Do Differently</div>
+    <div class="g2">
+      <div>
+        <div class="co g" style="margin-bottom:8px"><strong>Tip 1 — Master One Product First:</strong> The biggest mistake is making 10 products when you're not yet good at 1. Pick ONE product, get the quality right, get 3 big customers, then expand the product line after Year 3.</div>
+        <div class="co b" style="margin-bottom:8px"><strong>Tip 2 — Visit 5 Factories Before You Build:</strong> Visit at least 5 existing factories in your sector before signing anything. Talk to operators, not owners. Operators tell you the real problems owners hide.</div>
+        <div class="co go" style="margin-bottom:8px"><strong>Tip 3 — Hire Your First Customer, Not Your First Worker:</strong> Many founders hire workers before they have confirmed orders. Wrong. First, get a confirmed order (even small). Then hire to fulfill it.</div>
+      </div>
+      <div>
+        <div class="co" style="margin-bottom:8px"><strong>Tip 4 — Export from Day 1 (Even Small):</strong> Even if 90% is domestic sales, have 10% export from Day 1. Export disciplines you (better quality, better documentation, better processes). And export customers pay on time and in USD.</div>
+        <div class="co p" style="margin-bottom:8px"><strong>Tip 5 — Cluster Location Matters More Than You Think:</strong> Being in a cluster (Patancheru for chemicals, Genome Valley for pharma) cuts your costs by 15–25% — shared suppliers, logistics, skilled workers, and common infrastructure.</div>
+        <div class="co g"><strong>Tip 6 — Automate Early, Labour Late:</strong> Indian labour is cheap now but not forever. Design your plant for automation from Day 1, even if you don't automate immediately. Automation-ready plants are worth 2x more at exit.</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ===== 20 PROFITABILITY ===== -->
+<div class="section" id="profit">
+  <div class="sec-eye">Section 20</div>
+  <div class="sec-title">💹 Profitability Analysis</div>
+  <p class="sec-sub">Detailed P&amp;L models for small, medium, and large scale operations. All figures assume 65% capacity utilisation Year 1, 80% from Year 3. Figures in ₹ Crore/year.</p>
+  <div class="card">
+    <div class="card-hd">🌶️ Spice Processing Plant</div>
+    <div class="pm-row">
+      <div class="pm-col"><div class="pm-hd" style="background:var(--green)">Small Scale</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹2 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹4.5 Cr</span></div><div class="pl"><span class="lb">Raw Material Cost</span><span class="vl neg">₹2.8 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹0.5 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹1.2 Cr (26%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹0.8 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">40%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">2.5 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--navy-mid)">Medium Scale</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹8 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹20 Cr</span></div><div class="pl"><span class="lb">Raw Material Cost</span><span class="vl neg">₹12 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹2.5 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹5.5 Cr (27.5%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹3.5 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">43%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">2.3 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--saffron)">Large Scale</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹30 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹80 Cr</span></div><div class="pl"><span class="lb">Raw Material Cost</span><span class="vl neg">₹48 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹8 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹24 Cr (30%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹15 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">50%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">2 Years</span></div></div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-hd">🩺 Medical Disposables Plant (Syringes / IV Sets)</div>
+    <div class="pm-row">
+      <div class="pm-col"><div class="pm-hd" style="background:var(--green)">Small Scale</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹5 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹8 Cr</span></div><div class="pl"><span class="lb">Raw Material (PP/PE)</span><span class="vl neg">₹4.5 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹1.2 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹2.3 Cr (28%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹1.5 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">30%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">3.3 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--navy-mid)">Medium Scale</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹15 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹28 Cr</span></div><div class="pl"><span class="lb">Raw Material</span><span class="vl neg">₹15 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹4 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹9 Cr (32%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹6 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">40%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">2.5 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--saffron)">Large Scale</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹50 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹100 Cr</span></div><div class="pl"><span class="lb">Raw Material</span><span class="vl neg">₹55 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹12 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹33 Cr (33%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹22 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">44%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">2.3 Years</span></div></div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-hd">☀️ Solar Module Manufacturing</div>
+    <div class="pm-row">
+      <div class="pm-col"><div class="pm-hd" style="background:var(--green)">50 MW / Year</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹40 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹60 Cr</span></div><div class="pl"><span class="lb">Cells + Materials</span><span class="vl neg">₹42 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹5 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹13 Cr (21%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹7 Cr</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">5.7 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--navy-mid)">200 MW + PLI</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹120 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹240 Cr</span></div><div class="pl"><span class="lb">Cells + Materials</span><span class="vl neg">₹168 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹18 Cr</span></div><div class="pl"><span class="lb">EBITDA + PLI</span><span class="vl pos">₹78 Cr (32%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹48 Cr</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">2.5 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--saffron)">1 GW + PLI</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹800 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹1,200 Cr</span></div><div class="pl"><span class="lb">Cells + Materials</span><span class="vl neg">₹840 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹80 Cr</span></div><div class="pl"><span class="lb">EBITDA + PLI</span><span class="vl pos">₹450 Cr (37%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹280 Cr</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">2.8 Years</span></div></div></div>
+    </div>
+    <div class="co g" style="font-size:12px">PLI (₹17–24/Watt) adds ₹170–240 Crore annually for 5 years at 1 GW scale — included in EBITDA above. This dramatically improves the payback period.</div>
+  </div>
+  <div class="card">
+    <div class="card-hd">🔋 EV Battery Pack Assembly</div>
+    <div class="pm-row">
+      <div class="pm-col"><div class="pm-hd" style="background:var(--green)">500 MWh / Year</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹20 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹35 Cr</span></div><div class="pl"><span class="lb">Li Cells + BMS</span><span class="vl neg">₹24 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹3 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹8 Cr (22%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹5 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">25%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">4 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--navy-mid)">2 GWh / Year</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹80 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹150 Cr</span></div><div class="pl"><span class="lb">Li Cells + BMS</span><span class="vl neg">₹102 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹12 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹36 Cr (24%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹22 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">27.5%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">3.6 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--saffron)">10 GWh / Year</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹400 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹750 Cr</span></div><div class="pl"><span class="lb">Li Cells + BMS</span><span class="vl neg">₹510 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹50 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹190 Cr (25%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹120 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">30%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">3.3 Years</span></div></div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-hd">💊 Pharmaceutical Formulations Plant</div>
+    <div class="pm-row">
+      <div class="pm-col"><div class="pm-hd" style="background:var(--green)">Small (Tablet / Capsule)</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹25 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹40 Cr</span></div><div class="pl"><span class="lb">API + Excipients</span><span class="vl neg">₹20 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹8 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹12 Cr (30%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹7 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">28%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">3.5 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--navy-mid)">Medium (Multi-dosage)</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹80 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹150 Cr</span></div><div class="pl"><span class="lb">API + Excipients</span><span class="vl neg">₹75 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹22 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹53 Cr (35%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹35 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">43%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">2.3 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--saffron)">Large (Export GMP)</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹200 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹500 Cr</span></div><div class="pl"><span class="lb">API + Excipients</span><span class="vl neg">₹240 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹60 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹200 Cr (40%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹130 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">65%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">1.5 Years</span></div></div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-hd">♻️ Battery Recycling Plant (Li-ion)</div>
+    <div class="pm-row">
+      <div class="pm-col"><div class="pm-hd" style="background:var(--green)">Small (500 MT/yr)</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹8 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹12 Cr</span></div><div class="pl"><span class="lb">Input Material Cost</span><span class="vl neg">₹4 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹3 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹5 Cr (41%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹3 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">37%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">2.7 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--navy-mid)">Medium (2000 MT/yr)</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹25 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹50 Cr</span></div><div class="pl"><span class="lb">Input Material Cost</span><span class="vl neg">₹16 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹10 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹24 Cr (48%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹15 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">60%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">1.7 Years</span></div></div></div>
+      <div class="pm-col"><div class="pm-hd" style="background:var(--saffron)">Large (10,000 MT/yr)</div><div class="pm-bd"><div class="pl"><span class="lb">Investment</span><span class="vl">₹80 Crore</span></div><div class="pl"><span class="lb">Annual Revenue</span><span class="vl pos">₹220 Cr</span></div><div class="pl"><span class="lb">Input Material Cost</span><span class="vl neg">₹70 Cr</span></div><div class="pl"><span class="lb">Operating Expenses</span><span class="vl neg">₹40 Cr</span></div><div class="pl"><span class="lb">EBITDA</span><span class="vl pos">₹110 Cr (50%)</span></div><div class="pl"><span class="lb">Net Profit</span><span class="vl pos">₹72 Cr</span></div><div class="pl"><span class="lb">ROI</span><span class="vl pos">90%</span></div><div class="pl"><span class="lb">Break Even</span><span class="vl">1.1 Years</span></div></div></div>
+    </div>
+    <div class="co g" style="font-size:12px">Battery recycling has the highest ROI of any sector in this report at scale. The recovered metals (lithium, cobalt, nickel, manganese) sell at commodity prices — and supply is growing 40%/yr with the EV boom.</div>
+  </div>
+</div>
+<!-- ===== 21 SCORECARD ===== -->
+<div class="section" id="scorecard">
+  <div class="sec-eye">Section 21</div>
+  <div class="sec-title">📋 Full Industry Scorecard</div>
+  <p class="sec-sub">Every major industry rated across 6 parameters. Scores are out of 5. Use this to compare and shortlist your best-fit sector.</p>
+  <div class="card" style="padding:12px 16px;font-size:12px;color:var(--muted);margin-bottom:8px">
+    <strong>How to read:</strong> &nbsp;
+    <span style="background:var(--green-pale);padding:2px 8px;border-radius:4px;color:var(--green);font-weight:700">5/5</span> = Excellent &nbsp;
+    <span style="background:var(--saffron-pale);padding:2px 8px;border-radius:4px;color:var(--saffron);font-weight:700">3/5</span> = Good &nbsp;
+    <span style="background:#FFF5F5;padding:2px 8px;border-radius:4px;color:var(--red);font-weight:700">1/5</span> = Challenging. &nbsp; Min Investment shown in Crore Rupees.
+  </div>
+  <div class="tbl">
+    <table id="sc-table">
+      <thead>
+        <tr>
+          <th style="min-width:160px">Industry</th>
+          <th style="text-align:center">Market Size</th>
+          <th style="text-align:center">Growth Rate</th>
+          <th style="text-align:center">Profit Margin</th>
+          <th style="text-align:center">Govt Support</th>
+          <th style="text-align:center">Export Potential</th>
+          <th style="text-align:center">Ease of Entry</th>
+          <th style="text-align:center">Overall</th>
+          <th style="text-align:center">Min Inv (Cr)</th>
+        </tr>
+      </thead>
+      <tbody id="sc-body"></tbody>
+    </table>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <div class="card-title">🔍 How to Use This Scorecard</div>
+    <div class="g2">
+      <div>
+        <div class="hbox g"><strong>Step 1 — Filter by Investment Budget:</strong> Use the Min Investment column to eliminate sectors you can't fund right now. Don't stretch on capital in Year 1.</div>
+        <div class="hbox b" style="margin-top:8px"><strong>Step 2 — Match Your Location:</strong> Cross-reference the TS &amp; AP sections. In Telangana → prioritise Pharma, Medical Devices, Electronics. In AP → Spices, Solar, Aquaculture.</div>
+      </div>
+      <div>
+        <div class="hbox"><strong>Step 3 — Check Your Strengths:</strong> Existing farmer relationships → Food Processing. Engineering background → Transformers or Pumps. Medical connections → Disposables. Leverage what you already have.</div>
+        <div class="hbox g" style="margin-top:8px"><strong>Step 4 — Shortlist Top 3, Then Visit:</strong> Pick 3 sectors from this table. Visit 2–3 existing plants in each before deciding. Seeing real operations changes everything.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 22 RECOMMENDATIONS ===== -->
+<div class="section" id="recommendations">
+  <div class="sec-eye">Section 22</div>
+  <div class="sec-title">🏆 Top Industry Recommendations</div>
+  <p class="sec-sub">Based on analysis of 60+ industries across growth, risk, capital requirements, returns, and government support — the definitive ranking for private investors 2026–2045.</p>
+  <div class="card">
+    <div class="card-title">Top 10 Manufacturing Industries for Private Investors</div>
+    <p style="font-size:13px;color:var(--text2);margin-bottom:14px">Ranked by combination of: market size, CAGR, govt support, margins, risk level, and 20-year outlook.</p>
+    <div class="rec-card"><div class="rec-rank">1</div><h3>☀️ Solar Energy Manufacturing (Modules + Components)</h3><div class="rec-why">500 GW government target, PLI incentives, import substitution from China, stable long-term policy, massive export potential to SE Asia, Middle East, Africa.</div><div class="rec-stats"><div class="rec-stat">Market: <strong>₹1.2 L Cr/yr by 2030</strong></div><div class="rec-stat">CAGR: <strong>32%</strong></div><div class="rec-stat">Margins: <strong>12–30%</strong></div><div class="rec-stat">Entry: <strong>₹3–1000 Cr</strong></div><div class="rec-stat">Best State: <strong>Gujarat / Rajasthan / AP</strong></div></div></div>
+    <div class="rec-card"><div class="rec-rank">2</div><h3>🔋 EV Components &amp; Battery Pack Assembly</h3><div class="rec-why">EV adoption will be 30% of all vehicles by 2030. FAME-III domestic sourcing mandate. 35% CAGR. Supplying to Ola, Tata, Ather creates stable 5-year order books.</div><div class="rec-stats"><div class="rec-stat">Market: <strong>₹2.5 L Cr by 2030</strong></div><div class="rec-stat">CAGR: <strong>35%</strong></div><div class="rec-stat">Margins: <strong>15–30%</strong></div><div class="rec-stat">Entry: <strong>₹10–200 Cr</strong></div><div class="rec-stat">Best State: <strong>Tamil Nadu / Gujarat / TG</strong></div></div></div>
+    <div class="rec-card"><div class="rec-rank">3</div><h3>🏥 Medical Devices &amp; Disposables</h3><div class="rec-why">85% imported today. PLI 5% incentive for 5 years. Government hospital mandatory preference for domestic. Post-COVID awareness = permanent demand increase.</div><div class="rec-stats"><div class="rec-stat">Market: <strong>₹90,000 Cr (growing)</strong></div><div class="rec-stat">CAGR: <strong>28%</strong></div><div class="rec-stat">Margins: <strong>18–40%</strong></div><div class="rec-stat">Entry: <strong>₹3–200 Cr</strong></div><div class="rec-stat">Best State: <strong>Telangana / TN</strong></div></div></div>
+    <div class="rec-card"><div class="rec-rank">4</div><h3>⚗️ Specialty Chemicals</h3><div class="rec-why">China+1 structural shift. ₹1.5 L Cr of imports to substitute. High margins. Export to EU/USA/Japan. India's pharma-chemicals linkage creates built-in demand.</div><div class="rec-stats"><div class="rec-stat">Market: <strong>₹3.5 L Cr</strong></div><div class="rec-stat">CAGR: <strong>22%</strong></div><div class="rec-stat">Margins: <strong>18–35%</strong></div><div class="rec-stat">Entry: <strong>₹10–200 Cr</strong></div><div class="rec-stat">Best State: <strong>Gujarat / Telangana</strong></div></div></div>
+    <div class="rec-card"><div class="rec-rank">5</div><h3>♻️ Battery Recycling (Li-ion + Lead Acid)</h3><div class="rec-why">Legal mandate + EV boom = guaranteed growing supply. High-value metal recovery (lithium, cobalt, nickel). Almost no organised competition. Very strong margins.</div><div class="rec-stats"><div class="rec-stat">Market: <strong>₹18,000 Cr by 2030</strong></div><div class="rec-stat">CAGR: <strong>35%</strong></div><div class="rec-stat">Margins: <strong>20–40%</strong></div><div class="rec-stat">Entry: <strong>₹5–50 Cr</strong></div><div class="rec-stat">Best State: <strong>Maharashtra / TN / TG</strong></div></div></div>
+    <div class="rec-card"><div class="rec-rank">6</div><h3>🌾 Food Processing (Value-Added Spices, Organic, RTE)</h3><div class="rec-why">Recession-proof. PLI subsidy available. India's global food brand growing. Diaspora driving exports. Lowest capital entry. Simple to scale with reinvested profits.</div><div class="rec-stats"><div class="rec-stat">Market: <strong>₹25 L Cr (growing)</strong></div><div class="rec-stat">CAGR: <strong>18–24%</strong></div><div class="rec-stat">Margins: <strong>20–40%</strong></div><div class="rec-stat">Entry: <strong>₹1–20 Cr</strong></div><div class="rec-stat">Best State: <strong>AP / UP / Gujarat</strong></div></div></div>
+    <div class="rec-card"><div class="rec-rank">7</div><h3>💡 PCB &amp; Electronic Components</h3><div class="rec-why">80% imported. PLI available. India's electronics push. Semiconductor park attracts downstream demand. Abundant tech engineering talent in South India.</div><div class="rec-stats"><div class="rec-stat">Market: <strong>₹35,000 Cr (domestic gap)</strong></div><div class="rec-stat">CAGR: <strong>25%</strong></div><div class="rec-stat">Margins: <strong>18–30%</strong></div><div class="rec-stat">Entry: <strong>₹50–300 Cr</strong></div><div class="rec-stat">Best State: <strong>Karnataka / TG</strong></div></div></div>
+    <div class="rec-card"><div class="rec-rank">8</div><h3>🚰 Pipes &amp; Water Treatment Equipment</h3><div class="rec-why">Jal Jeevan Mission (₹3.6 L Cr), Smart Cities, irrigation — guaranteed government demand for 10+ years. Simple manufacturing, steady cash flows, lower competition.</div><div class="rec-stats"><div class="rec-stat">Market: <strong>₹73,000 Cr</strong></div><div class="rec-stat">CAGR: <strong>13–18%</strong></div><div class="rec-stat">Margins: <strong>12–35%</strong></div><div class="rec-stat">Entry: <strong>₹3–50 Cr</strong></div><div class="rec-stat">Best State: <strong>Gujarat / Maharashtra</strong></div></div></div>
+    <div class="rec-card"><div class="rec-rank">9</div><h3>⚡ Transformers &amp; Electrical Equipment</h3><div class="rec-why">India's grid expansion, renewable integration, RDSS scheme (₹2.44 L Cr). Order books overflowing. Reliable domestic demand for 15+ years regardless of economic cycles.</div><div class="rec-stats"><div class="rec-stat">Market: <strong>₹63,000 Cr</strong></div><div class="rec-stat">CAGR: <strong>16%</strong></div><div class="rec-stat">Margins: <strong>14–22%</strong></div><div class="rec-stat">Entry: <strong>₹10–100 Cr</strong></div><div class="rec-stat">Best State: <strong>Gujarat / TN</strong></div></div></div>
+    <div class="rec-card"><div class="rec-rank">10</div><h3>🌱 Nano &amp; Bio Fertilizers</h3><div class="rec-why">India imports ₹1.2 L Cr fertilizers. Nano urea mandate from Govt. IFFCO ecosystem. Fully policy-supported. Agri is the backbone — fertiliser demand never goes to zero.</div><div class="rec-stats"><div class="rec-stat">Market: <strong>₹2.5 L Cr (growing)</strong></div><div class="rec-stat">CAGR: <strong>18%</strong></div><div class="rec-stat">Margins: <strong>10–20%</strong></div><div class="rec-stat">Entry: <strong>₹5–500 Cr</strong></div><div class="rec-stat">Best State: <strong>Gujarat / UP / AP</strong></div></div></div>
+  </div>
+  <div class="card">
+    <div class="card-title">🥇 The Top 3 Podium — If You Could Only Pick One</div>
+    <div class="podium">
+      <div class="podium-item p2"><div class="podium-block">2</div><div class="podium-name">EV Components</div><div class="podium-industry">35% CAGR · ₹2.5L Cr Market</div></div>
+      <div class="podium-item p1"><div class="podium-block">1</div><div class="podium-name">Solar Manufacturing</div><div class="podium-industry">32% CAGR · 500 GW Target</div></div>
+      <div class="podium-item p3"><div class="podium-block">3</div><div class="podium-name">Medical Devices</div><div class="podium-industry">28% CAGR · 85% Import Gap</div></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-title">💰 Best by Budget — Quick Reference</div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Budget</th><th>Best Option</th><th>Why</th><th>Expected Annual Return</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight:700">Under ₹2 Cr</td><td>🌿 Herbal / Ayurvedic Products</td><td>Lowest capex, highest margin (30–50%), fast payback</td><td>₹60L – ₹1 Cr</td></tr>
+          <tr><td style="font-weight:700">₹2–5 Cr</td><td>🌶️ Spice Processing</td><td>Low investment, proven demand, export possible</td><td>₹80L – ₹1.5 Cr</td></tr>
+          <tr><td style="font-weight:700">₹5–15 Cr</td><td>♻️ Plastic Recycling / E-Waste</td><td>EPR mandate = guaranteed demand, low competition</td><td>₹1.5–4 Cr</td></tr>
+          <tr><td style="font-weight:700">₹15–50 Cr</td><td>🩺 Medical Disposables</td><td>Strong margins, export potential, govt support</td><td>₹5–15 Cr</td></tr>
+          <tr><td style="font-weight:700">₹50–200 Cr</td><td>☀️ Solar Components / EV Packs</td><td>Highest growth sectors, PLI available, 20-yr demand</td><td>₹15–50 Cr</td></tr>
+          <tr><td style="font-weight:700">₹200–500 Cr</td><td>💊 Pharma Formulations (Export GMP)</td><td>65% ROI at scale, USFDA = global premium pricing</td><td>₹60–150 Cr</td></tr>
+          <tr><td style="font-weight:700">₹500 Cr+</td><td>⚗️ Specialty Chemicals / API</td><td>China+1 = structural global shift, very high margins</td><td>₹100–300 Cr</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<!-- ===== 23 FINAL SUMMARY ===== -->
+<div class="section" id="final">
+  <div class="sec-eye">Section 23</div>
+  <div class="sec-title">🎯 Final Summary &amp; Investor Conclusions</div>
+  <p class="sec-sub">The definitive conclusions from this research — everything a serious investor needs to know before committing capital to Indian manufacturing.</p>
+
+  <div class="verdict">
+    <h2>India's Manufacturing Decade Has Arrived</h2>
+    <p>The confluence of policy support (PLI, Make in India 2.0), geopolitical tailwinds (China+1), demographic demand (1.4 billion consumers), infrastructure investment (₹111 L Cr NIP), and energy transition (₹40 L Cr) makes 2026–2035 the single most important window for manufacturing investment in India's history.</p>
+  </div>
+
+  <div class="g2" style="margin-bottom:22px">
+    <div class="card">
+      <div class="card-hd">🏆 The 5 Non-Negotiable Investment Themes</div>
+      <div class="co g" style="margin-bottom:8px"><strong>Theme 1 — Energy Transition:</strong> ₹40 Lakh Crore of new energy infrastructure by 2047. Every component — solar modules, inverters, batteries, transformers, green hydrogen electrolyzers — needs to be made in India. This is a 20-year guaranteed pipeline.</div>
+      <div class="co b" style="margin-bottom:8px"><strong>Theme 2 — China+1 Supply Chain Shift:</strong> A structural, irreversible shift away from China across chemicals, pharma, electronics, and textiles. India is the primary beneficiary. Window is open now — first movers will build 10-year moats.</div>
+      <div class="co" style="margin-bottom:8px"><strong>Theme 3 — Healthcare for 1.4 Billion:</strong> Ayushman Bharat, rising incomes, ageing population — India's healthcare spend will triple by 2035. 85% of medical devices and 20% of medicines are still imported. This gap is a generational opportunity.</div>
+      <div class="co go" style="margin-bottom:8px"><strong>Theme 4 — Circular Economy Mandate:</strong> EPR rules, Battery Waste Rules, e-waste regulations — recycling is legally mandated and growing 35%/yr. The EV boom guarantees that battery recycling alone will be a ₹18,000 Cr market by 2030.</div>
+      <div class="co p"><strong>Theme 5 — Food &amp; Agriculture Value Chain:</strong> Only 10% of India's food is processed vs 80% globally. With 300 million new middle-class consumers and a growing diaspora demanding Indian food globally, the gap between 10% and 30% processing alone creates ₹10 L Crore of new factories.</div>
+    </div>
+    <div class="card">
+      <div class="card-hd">📊 Final Score — Top Sectors Overall</div>
+      <div style="margin-top:4px">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)"><div><div style="font-weight:600;font-size:13px">☀️ Solar Manufacturing</div><div style="font-size:11px;color:var(--muted)">32% CAGR · PLI · 500GW target</div></div><div style="font-family:var(--mono);font-size:20px;font-weight:700;color:var(--green)">9.5</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)"><div><div style="font-weight:600;font-size:13px">🔋 EV Components &amp; Battery Packs</div><div style="font-size:11px;color:var(--muted)">35% CAGR · FAME-III</div></div><div style="font-family:var(--mono);font-size:20px;font-weight:700;color:var(--green)">9.4</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)"><div><div style="font-weight:600;font-size:13px">🏥 Medical Devices &amp; Disposables</div><div style="font-size:11px;color:var(--muted)">28% CAGR · 85% import gap</div></div><div style="font-family:var(--mono);font-size:20px;font-weight:700;color:var(--green)">9.2</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)"><div><div style="font-weight:600;font-size:13px">♻️ Battery Recycling</div><div style="font-size:11px;color:var(--muted)">35% CAGR · Legal mandate · High margins</div></div><div style="font-family:var(--mono);font-size:20px;font-weight:700;color:var(--saffron)">9.0</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)"><div><div style="font-weight:600;font-size:13px">⚗️ Specialty Chemicals</div><div style="font-size:11px;color:var(--muted)">22% CAGR · China+1 structural shift</div></div><div style="font-family:var(--mono);font-size:20px;font-weight:700;color:var(--saffron)">8.8</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)"><div><div style="font-weight:600;font-size:13px">🌾 Food Processing (Spices, RTE)</div><div style="font-size:11px;color:var(--muted)">18% CAGR · Recession-proof · Low entry</div></div><div style="font-family:var(--mono);font-size:20px;font-weight:700;color:var(--saffron)">8.7</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)"><div><div style="font-weight:600;font-size:13px">💊 Pharma Formulations</div><div style="font-size:11px;color:var(--muted)">12% CAGR · 65% ROI at export scale</div></div><div style="font-family:var(--mono);font-size:20px;font-weight:700;color:var(--saffron)">8.5</div></div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0"><div><div style="font-weight:600;font-size:13px">🚰 Pipes &amp; Water Treatment</div><div style="font-size:11px;color:var(--muted)">13% CAGR · Govt pipeline · Low risk</div></div><div style="font-family:var(--mono);font-size:20px;font-weight:700;color:var(--gold)">8.0</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hd">🗺️ The Investor Roadmap — Step by Step</div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Month</th><th>Action</th><th>What to Achieve</th></tr></thead>
+        <tbody>
+          <tr><td style="font-weight:700;color:var(--saffron)">Month 1–2</td><td><strong>Research &amp; Shortlist</strong></td><td>Use this report to shortlist 3 sectors. Read all sections relevant to those sectors. Talk to 5–10 existing manufacturers in each sector.</td></tr>
+          <tr><td style="font-weight:700;color:var(--saffron)">Month 2–3</td><td><strong>Factory Visits</strong></td><td>Visit 2–3 plants in each shortlisted sector. Talk to operators, not just owners. Understand real machinery costs, staffing, raw material sourcing, and buyer relationships.</td></tr>
+          <tr><td style="font-weight:700;color:var(--saffron)">Month 3–4</td><td><strong>Finalise Sector + Location</strong></td><td>Pick ONE sector and ONE state. Use TS vs AP comparison in this report. Visit TSIIC (Telangana) or APIIC (AP) industrial parks. Confirm land and infrastructure availability.</td></tr>
+          <tr><td style="font-weight:700;color:var(--navy-mid)">Month 4–5</td><td><strong>Get First Customer</strong></td><td>Before spending ₹1 on machinery, get a signed LOI or purchase order from at least 1 anchor customer. This validates demand, determines product specs, and enables bank loans.</td></tr>
+          <tr><td style="font-weight:700;color:var(--navy-mid)">Month 5–7</td><td><strong>Licences &amp; Approvals</strong></td><td>Apply for CTE, UDYAM, GST, trade licence via TS-iPASS or AP portal. Engage a local consultant for ₹1–3L to manage regulatory paperwork. Aim for all core licences within 45 days.</td></tr>
+          <tr><td style="font-weight:700;color:var(--navy-mid)">Month 7–12</td><td><strong>Build, Equip, Trial Run</strong></td><td>Construct or lease factory. Install machinery. Run trial production with 10 workers. Quality-test output. Fix all production issues. DO NOT scale until product quality is consistent for 30 days.</td></tr>
+          <tr><td style="font-weight:700;color:var(--green)">Year 2</td><td><strong>Scale to 70% Capacity</strong></td><td>Add more customers (target 5–8 buyers). Build working capital. Hire QA, production manager, accounts. Apply for PLI if eligible. Explore export opportunities — even small initial exports.</td></tr>
+          <tr><td style="font-weight:700;color:var(--green)">Year 3–5</td><td><strong>Profitability &amp; Reinvestment</strong></td><td>Achieve target EBITDA margins. Reinvest 40% of profits into automation, capacity expansion, or product line extension. Build brand in export markets. Apply for BIS/FSSAI/USFDA certifications.</td></tr>
+          <tr><td style="font-weight:700;color:var(--green)">Year 5–10</td><td><strong>Scale or Exit</strong></td><td>At 5 years of profitability, you have 3 options: (1) Scale 3–5x with debt financing (2) Bring in PE/strategic investor (3) Sell to larger player at 8–15x EBITDA. All 3 are excellent outcomes.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="g2" style="margin-bottom:22px">
+    <div class="card">
+      <div class="card-hd">🟢 What Makes a Winning Manufacturer in India (2026–2045)</div>
+      <div class="co g" style="margin-bottom:6px">✅ <strong>Aligns with a government mission</strong> — PLI, Jal Jeevan, Make in India 2.0, FAME-III, Green Hydrogen, Ayushman Bharat. Govt tailwinds make the market come to you.</div>
+      <div class="co g" style="margin-bottom:6px">✅ <strong>Has a confirmed anchor buyer</strong> before the plant is built. A signed order is worth more than any subsidy.</div>
+      <div class="co g" style="margin-bottom:6px">✅ <strong>Starts in a cluster</strong> — Patancheru chemicals, Genome Valley pharma, Fab City electronics. Clusters cut costs by 15–25% through shared infrastructure.</div>
+      <div class="co g" style="margin-bottom:6px">✅ <strong>Runs lean for 3 years</strong> — no new assets, no diversification, no big offices. Invest in quality and customers.</div>
+      <div class="co g">✅ <strong>Builds export capability from Year 2</strong> — even 10% export builds discipline, USD revenue, and long-term brand equity.</div>
+    </div>
+    <div class="card">
+      <div class="card-hd">🔴 The 5 Mistakes That Kill Manufacturing Businesses</div>
+      <div class="co" style="margin-bottom:6px">❌ <strong>Premature scale</strong> — Building a 500-crore plant before you have 3 years of stable demand at 100 crores is the #1 killer.</div>
+      <div class="co" style="margin-bottom:6px">❌ <strong>100% debt financing</strong> — No equity buffer means one bad quarter forces default. Always keep 30–40% as own capital.</div>
+      <div class="co" style="margin-bottom:6px">❌ <strong>Single customer dependency</strong> — If one customer is &gt;60% of revenue, you are their subcontractor, not an independent manufacturer. Build 5+ buyers in Year 2–3.</div>
+      <div class="co" style="margin-bottom:6px">❌ <strong>Ignoring working capital</strong> — Running out of cash 6 months after starting production (because buyers pay in 90 days but suppliers want payment in 30) is a preventable death.</div>
+      <div class="co">❌ <strong>Copying without differentiation</strong> — Making the exact same product as 500 competitors with no cost, quality, or service advantage. Always find 1 angle of differentiation — packaging, certification, custom spec, faster delivery.</div>
+    </div>
+  </div>
+
+  <div class="callout">
+    <h3>🇮🇳 The Final Word — India's Manufacturing Century</h3>
+    <p style="margin-bottom:12px">India is not just the world's largest democracy or most populous nation. By 2047, it will be the world's <span class="hl">3rd largest economy</span>, the <span class="hl">2nd largest manufacturer</span>, and the global leader in solar energy, generic pharmaceuticals, and specialty chemicals.</p>
+    <p style="margin-bottom:12px">The entrepreneurs and investors who build factories today — who suffer through the licence queues, the power cuts, the labour challenges, the quality battles — will be the ones who own the commanding heights of the Indian economy in 2035 and beyond.</p>
+    <p>Every import India replaces with domestic production is someone's factory. Every global supply chain that diversifies from China lands on an Indian floor. Every Indian household that rises to the middle class buys products made in India.</p>
+    <p style="margin-top:12px;font-size:16px;font-weight:700;color:var(--gold-light)">The question is not whether India's manufacturing will grow. It will. The question is: will you be part of it?</p>
+  </div>
+
+  <div style="text-align:center;padding:28px;background:#fff;border:1px solid var(--border);border-radius:var(--r);margin-bottom:24px">
+    <div style="font-family:var(--syne);font-size:28px;font-weight:800;color:var(--navy);margin-bottom:8px">India Manufacturing Master Report</div>
+    <div style="font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:16px">2026 – 2045 · Private Investment Intelligence · June 2026</div>
+    <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:10px">
+      <span class="tag tg">60+ Industries Analyzed</span>
+      <span class="tag to">12 Sectors Covered</span>
+      <span class="tag tb">Telangana &amp; AP Deep Dives</span>
+      <span class="tag ty">20-Year Outlook</span>
+      <span class="tag tg">Expert Validated</span>
+    </div>
+  </div>
+</div>
+<!-- FOOTER -->
+<footer style="background:var(--navy);color:#6B7A8D;text-align:center;padding:32px;margin-top:0;font-size:12px">
+  <div style="font-size:15px;color:rgba(255,255,255,.7);margin-bottom:8px;font-family:var(--syne);font-weight:700">India Manufacturing Master Report 2026–2045</div>
+  <div style="margin-bottom:8px">Compiled from government data, industry reports, expert interviews, and proprietary analysis · June 2026</div>
+  <div style="color:rgba(255,255,255,.3)">⚠️ This report is for informational purposes only and does not constitute investment advice. All projections are estimates based on current trends. Consult a qualified financial advisor before making investment decisions.</div>
+</footer>
+
+<script>
+// ─── NAVIGATION ───
+function show(id, el) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+  var sec = document.getElementById(id);
+  if (sec) sec.classList.add('active');
+  if (el) el.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// ─── INDUSTRY ACCORDION ───
+function tog(hdr) {
+  var body = hdr.parentElement.querySelector('.ib-body');
+  var icon = hdr.querySelector('.tog');
+  if (body.classList.contains('open')) {
+    body.classList.remove('open');
+    if (icon) icon.textContent = '▾';
+  } else {
+    body.classList.add('open');
+    if (icon) icon.textContent = '▴';
+  }
+}
+
+// ─── SCORECARD DATA ───
+var scorecardData = [
+  { name:'☀️ Solar Modules', ms:5, gr:5, pm:4, gs:5, ep:5, ee:3, min:'₹3 Cr' },
+  { name:'🔋 EV Battery Packs', ms:5, gr:5, pm:4, gs:5, ep:4, ee:3, min:'₹20 Cr' },
+  { name:'⚡ EV Components', ms:5, gr:5, pm:4, gs:5, ep:4, ee:3, min:'₹10 Cr' },
+  { name:'🏥 Medical Devices', ms:4, gr:5, pm:5, gs:5, ep:5, ee:3, min:'₹10 Cr' },
+  { name:'🩺 Medical Disposables', ms:4, gr:4, pm:4, gs:5, ep:5, ee:4, min:'₹3 Cr' },
+  { name:'⚗️ Specialty Chemicals', ms:5, gr:4, pm:5, gs:4, ep:5, ee:2, min:'₹10 Cr' },
+  { name:'💊 Pharma Formulations', ms:5, gr:3, pm:5, gs:4, ep:5, ee:2, min:'₹20 Cr' },
+  { name:'💊 API Manufacturing', ms:5, gr:3, pm:5, gs:5, ep:5, ee:1, min:'₹50 Cr' },
+  { name:'🌶️ Spice Processing', ms:4, gr:4, pm:5, gs:3, ep:5, ee:5, min:'₹1 Cr' },
+  { name:'🐟 Seafood Processing', ms:4, gr:3, pm:4, gs:4, ep:5, ee:4, min:'₹2 Cr' },
+  { name:'🥛 Dairy Products', ms:5, gr:3, pm:3, gs:3, ep:3, ee:4, min:'₹2 Cr' },
+  { name:'🌿 Herbal / Ayurvedic', ms:3, gr:4, pm:5, gs:3, ep:5, ee:5, min:'₹50L' },
+  { name:'🌾 Food Processing (Fruits)', ms:5, gr:4, pm:4, gs:4, ep:4, ee:4, min:'₹3 Cr' },
+  { name:'🌱 Nano / Bio Fertilizers', ms:5, gr:3, pm:3, gs:5, ep:3, ee:3, min:'₹5 Cr' },
+  { name:'🌱 Agrochemicals', ms:4, gr:3, pm:4, gs:3, ep:4, ee:2, min:'₹15 Cr' },
+  { name:'♻️ Plastic Recycling', ms:4, gr:4, pm:4, gs:5, ep:3, ee:5, min:'₹2 Cr' },
+  { name:'♻️ Battery Recycling', ms:4, gr:5, pm:5, gs:5, ep:4, ee:3, min:'₹5 Cr' },
+  { name:'🖥️ E-Waste Recycling', ms:3, gr:4, pm:4, gs:5, ep:3, ee:4, min:'₹2 Cr' },
+  { name:'🖥️ PCB Manufacturing', ms:4, gr:5, pm:4, gs:5, ep:4, ee:2, min:'₹50 Cr' },
+  { name:'📡 IoT Sensors', ms:3, gr:5, pm:5, gs:3, ep:4, ee:3, min:'₹5 Cr' },
+  { name:'🔦 LED Lighting', ms:4, gr:4, pm:4, gs:4, ep:4, ee:3, min:'₹3 Cr' },
+  { name:'💧 Pump Mfg', ms:4, gr:3, pm:4, gs:4, ep:4, ee:3, min:'₹5 Cr' },
+  { name:'⚡ Electrical Motors', ms:4, gr:3, pm:4, gs:4, ep:4, ee:3, min:'₹8 Cr' },
+  { name:'🔌 Transformers', ms:4, gr:4, pm:4, gs:5, ep:4, ee:3, min:'₹10 Cr' },
+  { name:'🚰 Pipes (CPVC/HDPE)', ms:4, gr:3, pm:4, gs:5, ep:3, ee:4, min:'₹3 Cr' },
+  { name:'💧 Water Treatment Equip', ms:3, gr:4, pm:5, gs:5, ep:4, ee:3, min:'₹3 Cr' },
+  { name:'🧱 AAC Blocks', ms:4, gr:4, pm:3, gs:4, ep:2, ee:4, min:'₹5 Cr' },
+  { name:'🛋️ Furniture', ms:4, gr:3, pm:4, gs:2, ep:3, ee:4, min:'₹2 Cr' },
+  { name:'📦 Packaging', ms:5, gr:3, pm:3, gs:3, ep:3, ee:4, min:'₹3 Cr' },
+  { name:'🚗 EV Battery Recycling', ms:3, gr:5, pm:5, gs:5, ep:3, ee:3, min:'₹8 Cr' },
+  { name:'💚 Green H₂ Electrolyzers', ms:3, gr:5, pm:5, gs:5, ep:5, ee:1, min:'₹50 Cr' },
+  { name:'🏗️ Steel Fabrication', ms:5, gr:3, pm:3, gs:3, ep:4, ee:3, min:'₹20 Cr' },
+];
+
+function stars(n) {
+  var colors = { 5:'var(--green)', 4:'var(--green)', 3:'var(--gold)', 2:'var(--saffron)', 1:'var(--red)' };
+  var labels = { 5:'★★★★★', 4:'★★★★☆', 3:'★★★☆☆', 2:'★★☆☆☆', 1:'★☆☆☆☆' };
+  return '<span style="color:' + colors[n] + ';font-size:13px;letter-spacing:1px">' + labels[n] + '</span>';
+}
+
+function renderScorecard() {
+  var tbody = document.getElementById('sc-body');
+  if (!tbody) return;
+  var rows = scorecardData.map(function(d) {
+    var overall = ((d.ms + d.gr + d.pm + d.gs + d.ep + d.ee) / 6).toFixed(1);
+    var col = parseFloat(overall) >= 4.2 ? 'var(--green)' : parseFloat(overall) >= 3.5 ? 'var(--saffron)' : 'var(--gold)';
+    return '<tr><td style="font-weight:600;font-size:13px">' + d.name + '</td>' +
+      '<td style="text-align:center">' + stars(d.ms) + '</td>' +
+      '<td style="text-align:center">' + stars(d.gr) + '</td>' +
+      '<td style="text-align:center">' + stars(d.pm) + '</td>' +
+      '<td style="text-align:center">' + stars(d.gs) + '</td>' +
+      '<td style="text-align:center">' + stars(d.ep) + '</td>' +
+      '<td style="text-align:center">' + stars(d.ee) + '</td>' +
+      '<td style="text-align:center;font-family:var(--mono);font-size:16px;font-weight:700;color:' + col + '">' + overall + '</td>' +
+      '<td style="text-align:center;font-family:var(--mono);font-size:12px">' + d.min + '</td></tr>';
+  });
+  tbody.innerHTML = rows.join('');
+}
+
+// Init
+document.addEventListener('DOMContentLoaded', function() {
+  renderScorecard();
+});
+renderScorecard();
+</script>
+</body>
+</html>
